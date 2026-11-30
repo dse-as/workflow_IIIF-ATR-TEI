@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0700" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0700#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0700</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0700_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0700_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_2_tl_1"/>18. Juni 
+               <lb xml:id="p001_tr_2_tl_2"/>Lieber Herr Haushofer 
+               <lb xml:id="p001_tr_2_tl_3"/>Vielen Dank noch für Ihren letzten Brief, 
+               <lb xml:id="p001_tr_2_tl_4"/>die Zeit eilt, der Aufsatz "Stellung 
+               <lb xml:id="p001_tr_2_tl_5"/>der Jugend", der dieses Semesters[sic] Anfang 
+               <lb xml:id="p001_tr_2_tl_6"/>war, liegt nun hinter einfachem 
+               <lb xml:id="p001_tr_2_tl_8"/>u. strengem Arbeiten ganz zurück – 
+               <lb xml:id="p001_tr_2_tl_9"/>So sehr bin ich diese Wochen in 
+               <lb xml:id="p001_tr_2_tl_11"/>Verlosungen, Lektüre u. Dissertation befangen 
+               <lb xml:id="p001_tr_2_tl_12"/>dass ich mich, wenn auch befriedigt, 
+               <lb xml:id="p001_tr_2_tl_13"/>doch wie in einem Panzer fühle – 
+               <lb xml:id="p001_tr_2_tl_14"/>Ich kan[ meinen Fleiss nur motivieren 
+               <lb xml:id="p001_tr_2_tl_15"/>u. aufrecht erhalten mit der 
+               <lb xml:id="p001_tr_2_tl_16"/>Hoffnung, dass ich auf ein Ziel, <del rend="overstrike">hin</del>, 
+               <lb xml:id="p001_tr_2_tl_17"/>auf den Doktor hin arbeite: und 
+               <lb xml:id="p001_tr_2_tl_19"/>tatsächlich hat sich darauf jetzt 
+               <lb xml:id="p001_tr_2_tl_20"/>mein ganzer Wunsch konzentriert. 
+               <lb xml:id="p001_tr_2_tl_21"/>Ich möchte frei werden, für ganz 
+               <lb xml:id="p001_tr_2_tl_22"/>andere Dinge, u. dafür muss ich 
+               <lb xml:id="p001_tr_2_tl_24"/>mein Studium bald zu Ende 
+               <lb xml:id="p001_tr_2_tl_25"/>bringen –</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0700_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>Und darum muss ich Sie heute um 
+               <lb xml:id="p002_tr_1_tl_2"/>einige Ratschläge bitten: 
+               <lb xml:id="p002_tr_1_tl_3"/>Das Hauptkapitel meiner Arbeit 
+               <lb xml:id="p002_tr_1_tl_4"/>soll die Wirtschaftlichen Verhältnisse 
+               <lb xml:id="p002_tr_1_tl_5"/>des Oberengadins im Mittelalter 
+               <lb xml:id="p002_tr_1_tl_6"/>behandeln. Dazu fehlen mir bis jetzt, 
+               <lb xml:id="p002_tr_1_tl_7"/>ausser ganz wenigen Quellen über 
+               <lb xml:id="p002_tr_1_tl_8"/>Alpen, Abgaben, u. Meyerhöfe, alle 
+               <lb xml:id="p002_tr_1_tl_9"/>Mittel: Wo findet man Literatur 
+               <lb xml:id="p002_tr_1_tl_10"/>über dieses Thema? 
+               <lb xml:id="p002_tr_1_tl_11"/>Vor allem sollte ich ein Karte des 
+               <lb xml:id="p002_tr_1_tl_12"/>Gebieter anzuehenen, (d. h. auf der 
+               <lb xml:id="p002_tr_1_tl_13"/>(Grundlage einer Siegfriedkarte) 
+               <lb xml:id="p002_tr_1_tl_14"/>u. hierzu fehlen mir nun wirklich 
+               <lb xml:id="p002_tr_1_tl_15"/>alle Voraussetzungen. Können Sie mir 
+               <lb xml:id="p002_tr_1_tl_16"/>darin etwas helfen? 
+               <lb xml:id="p002_tr_1_tl_17"/>ich denke dass Sie selbst sehr viel 
+               <lb xml:id="p002_tr_1_tl_18"/>arbeiten u. scheue mich eigentlich, 
+               <lb xml:id="p002_tr_1_tl_19"/>Ihre Zeit in Anspruch zu nehmen – 
+               <lb xml:id="p002_tr_1_tl_20"/>vielleicht sagen Sie mir nur, an <hi rendition="#u">wen</hi> ich 
+               <lb xml:id="p002_tr_1_tl_21"/>mich wenden soll? 
+               <lb xml:id="p002_tr_1_tl_22"/>Hoffentlich geht es Ihnen gut, – werden Sie 
+               <lb xml:id="p002_tr_1_tl_23"/>wohl, wie wir, Som[erferien haben, der 
+               <lb xml:id="p002_tr_1_tl_24"/>Stadt entgehen können? 
+               <lb xml:id="p002_tr_1_tl_25"/>Mit herzlichem Gruss Ihre 
+               <lb xml:id="p002_tr_1_tl_26"/>An[emarie Schwarzenbach</p>
+         </div>
+      </body>
+   </text>
+</TEI>
