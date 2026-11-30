@@ -54,13 +54,19 @@ def authenticate_with_transkribus(creds):
         "protocol/openid-connect/token"
     )
 
+    username = creds.get("username") or creds.get("user")
+    password = creds.get("password") or creds.get("pw")
+
+    if not username or not password:
+        raise ValueError("Missing username or password in credentials.")
+
     response = requests.post(
         auth_url,
         data={
             "grant_type": "password",
             "client_id": "transkribus-api-client",
-            "username": creds["username"],
-            "password": creds["password"],
+            "username": username.strip(),
+            "password": password.strip(),
         },
         timeout=30
     )
