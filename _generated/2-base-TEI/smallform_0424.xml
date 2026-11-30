@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="smallform_0424" type="dseas-smallform" xml:base="https://annemarie-schwarzenbach.ch/smallform_0424#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>smallform_0424</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl corresp="smallform_0424">
+               <persName key="person_0082" type="author">Schwarzenbach, Annemarie (1908-1942)</persName>
+               <bibl>
+                  <title level="j"/>
+                  <date/>
+                  <biblScope/>
+               </bibl>
+            </bibl>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="smallform_0424_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="smallform">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0424_001.tif"/>
+            <milestone unit="textregion" xml:id="p001_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_r_tl_1"/>Plaza Hotel 
+               <lb xml:id="p001_r_tl_2"/>Von Annemarie <hi rendition="#g">Clark</hi></p>
+            <p>
+               <lb xml:id="p001_r_tl_3"/>Es ist sicher gleichgültig, ob dieses "Plaza" sich ge 
+               <lb xml:id="p001_r_tl_4" break="no"/>rade in New York befindet oder in Bombay und Kal 
+               <lb xml:id="p001_r_tl_5" break="no"/>kutta, in Takio, auf den Bahamas – sicher wohnen 
+               <lb xml:id="p001_r_tl_6"/>dort, auf den Bahamas, heute schon viele Leute, die 
+               <lb xml:id="p001_r_tl_7"/>reich sind, und sich deswegen weder als "Emigran 
+               <lb xml:id="p001_r_tl_8" break="no"/>ten" noch als "Refugees" zu bezeichnen brauchen, und 
+               <lb xml:id="p001_r_tl_9"/>ich weiß aus eigener Erfahrung, daß die Plazas' und 
+               <lb xml:id="p001_r_tl_10"/>Ritz' und Palace–Hotels in der ganzen Welt sich 
+               <lb xml:id="p001_r_tl_11"/>gleichen: ihre Badezimmer haben die gleichen Ausmaße, 
+               <lb xml:id="p001_r_tl_12"/>der in ihren Bars eisgekühlte "Dry Martini" schmeckt 
+               <lb xml:id="p001_r_tl_13"/>gleich, auch die Preise, in Singapore und in Barcelona, 
+               <lb xml:id="p001_r_tl_14"/>oder auf dem Ozeandampfer, sind mindestens vergleich 
+               <lb xml:id="p001_r_tl_15" break="no"/>bar, – höchstens daß die Kellner und die Stewards in 
+               <lb xml:id="p001_r_tl_16"/>Suez die Jacken wechseln, denn gerade dort, am Aus 
+               <lb xml:id="p001_r_tl_17" break="no"/>gang des Suez–Kanals, erkältet man sich leicht, und es 
+               <lb xml:id="p001_r_tl_18"/>wird auch den Gästen anempfohlen, ihre weißen Dinner- 
+               <lb xml:id="p001_r_tl_19"/>Jackets aus Indien mit den schwarzen, in Europa 
+               <lb xml:id="p001_r_tl_20"/>üblichen Smokings zu vertauschen. Ich kenne Welt 
+               <lb xml:id="p001_r_tl_21" break="no"/>reisende, die in New York ihr Billet bestellt und gleich 
+               <lb xml:id="p001_r_tl_22"/>erklärt haben, sie hätten nicht mehr als drei Sommer 
+               <lb xml:id="p001_r_tl_23" break="no"/>monate Zeit, und die dann also in ihrer weißlackierten 
+               <lb xml:id="p001_r_tl_24"/>Kabine in knapp drei Monaten die Erde umsegelten, 
+               <lb xml:id="p001_r_tl_25"/>schneller als Jules Verne. Ich habe das Buch von 
+               <lb xml:id="p001_r_tl_26"/>Jean Cocteau gelesen, der auch den Rekord überbot 
+               <lb xml:id="p001_r_tl_27"/>und keine neunzig Tage brauchte, um in den Häfen 
+               <lb xml:id="p001_r_tl_28"/>von Indien, China und Australien mit gelben, schwar 
+               <lb xml:id="p001_r_tl_29" break="no"/>zen und vor allem französischen Matrosen seine Opium 
+               <lb xml:id="p001_r_tl_30" break="no"/>pfeife zu kosten und sich überdies in Japan von der 
+               <lb xml:id="p001_r_tl_31"/>französischen Botschaft zum Diner einladen, in Hawaii 
+               <lb xml:id="p001_r_tl_32"/>von schönen, eingeborenen Mädchen mit Seerosen be 
+               <lb xml:id="p001_r_tl_33" break="no"/>kränzen zu lassen. Ich erinnere mich ferner genau, wie 
+               <lb xml:id="p001_r_tl_34"/>ich nach einer langen Wüstenfahrt nach Jerusalem kam,
+               <milestone unit="textregion" xml:id="p001_r_2"/>
+               <lb xml:id="p001_r_2_tl_1"/>dort im Hotel "King David Tower" zuerst einen Cock 
+               <lb xml:id="p001_r_2_tl_2" break="no"/>tail trank, dann ein Plakat sah mit der Ankündigung, 
+               <lb xml:id="p001_r_2_tl_3"/>daß der Geiger jüdischer Abstammung, der noch vor 
+               <lb xml:id="p001_r_2_tl_4"/>drei Jahren ein Publikum in Berlin in Entzücken ver 
+               <lb xml:id="p001_r_2_tl_5" break="no"/>setzt hatte, als er das Brahms-Violinkonzert mit Furt 
+               <lb xml:id="p001_r_2_tl_6" break="no"/>wängler als Dirigenten spielte, – am gleichen Abend 
+               <lb xml:id="p001_r_2_tl_7"/>in der Zions-Halle von Jerusalem das gleiche Konzert 
+               <lb xml:id="p001_r_2_tl_8"/>spielen würde. Im gleichen Hotel – ebenso gut hätte 
+               <lb xml:id="p001_r_2_tl_9"/>es "Jerusalem Plaza" heißen können – traf ich fünf 
+               <lb xml:id="p001_r_2_tl_10"/>junge Mädchen und ihre beiden ältlichen Lehrerinnen 
+               <lb xml:id="p001_r_2_tl_11"/>aus einem Bostoner Mädchenpensionat. Sie waren 
+               <lb xml:id="p001_r_2_tl_12"/>18 bis 20 Jahre alt, noch nicht verlobt, hatten Sommer 
+               <lb xml:id="p001_r_2_tl_13" break="no"/>ferien, und sollten die Welt kennen lernen. Sie hatten 
+               <lb xml:id="p001_r_2_tl_14"/>den Hafen von New York, die Freiheitsstatue, den Fel 
+               <lb xml:id="p001_r_2_tl_15" break="no"/>sen von Gibraltar, Marseille, Genua, den Vesuv, Capri 
+               <lb xml:id="p001_r_2_tl_16"/>und die Kanonen von Malta gesehen, hatten zum Früh 
+               <lb xml:id="p001_r_2_tl_17" break="no"/>stück kalifornischen, spanischen, dann Orangensaft aus 
+               <lb xml:id="p001_r_2_tl_18"/>Jaffa getrunken, hatten die Moscheen von Damaskus, 
+               <lb xml:id="p001_r_2_tl_19"/>die Ruinen von Baalbek, einen Kamelrücken und den 
+               <lb xml:id="p001_r_2_tl_20"/>See Genezareth gesehen und würden noch Indien sehen, 
+               <lb xml:id="p001_r_2_tl_21"/>das "Plaza" von Bombay, die Nächte und Kirschblüten 
+               <lb xml:id="p001_r_2_tl_22"/>von Japan. – Ich weiß jetzt auch wieder, warum ich 
+               <lb xml:id="p001_r_2_tl_23"/>mich an die belanglosen amerikanischen Pensions 
+               <lb xml:id="p001_r_2_tl_24" break="no"/>schülerinnen genau so deutlich erinnere wie an das 
+               <lb xml:id="p001_r_2_tl_25"/>Konzert von Hubermann, das doch damals, als ich 
+               <lb xml:id="p001_r_2_tl_26"/>noch taumelte vom Schwindel weißer Nebel aus Hitze, 
+               <lb xml:id="p001_r_2_tl_27"/>von Entbehrungen und menschenleeren Weiten, über 
+               <lb xml:id="p001_r_2_tl_28"/>mich hereinbrach mit den vollen Klängen menschlicher 
+               <lb xml:id="p001_r_2_tl_29"/>Trauer, bewegter Süße. Die Mädchen im David-Tower- 
+               <lb xml:id="p001_r_2_tl_30"/>Hotel hingegen waren bestimmt belanglos, sind ohne 
+               <lb xml:id="p001_r_2_tl_31"/>Zwischenfall nach New York zurückgekehrt, haben sich 
+               <lb xml:id="p001_r_2_tl_32"/>ihre Abendkleider für die nächste Saison bestellt und sind 
+               <lb xml:id="p001_r_2_tl_33"/>jetzt glücklich verheiratet, mit wenig Erinnerungen, aber 
+               <lb xml:id="p001_r_2_tl_34"/>mit Sommerhäusern in Florida, in Palm Beach, Kali 
+               <lb xml:id="p001_r_2_tl_35" break="no"/>fornien, und Jachten.</p>
+            <p>
+               <lb xml:id="p001_r_2_tl_36"/>Aber ich traf damals, in Jerusalem, nicht allein ein, 
+               <lb xml:id="p001_r_2_tl_37"/>sondern mit meinem jungen Freund Paul, einem Stu 
+               <lb xml:id="p001_r_2_tl_38" break="no"/>denten der Anthropologie der Universität Chicago, der 
+               <lb xml:id="p001_r_2_tl_39"/>eines jener Mädchen kannte, mit ihr auf Jugendbällen 
+               <lb xml:id="p001_r_2_tl_40"/>getanzt hatte und sich beinahe als ihr Verlobter be 
+               <lb xml:id="p001_r_2_tl_41" break="no"/>trachtete. Seit zwei Jahren saß Paul auf einem Aus 
+               <lb xml:id="p001_r_2_tl_42" break="no"/>grabungshügel in Syrien; er war "hängen geblieben", 
+               <lb xml:id="p001_r_2_tl_43"/>hatte eine prähistorische Höhle ausgegraben, kochen ge 
+               <lb xml:id="p001_r_2_tl_44" break="no"/>lernt und sehr viel Whisky getrunken. Da kam das 
+               <lb xml:id="p001_r_2_tl_45"/>Telegramm aus dem "Plaza" in Damaskus, – er 
+               <lb xml:id="p001_r_2_tl_46"/>machte sich sofort auf, bat den Direktor, ihm ein paar 
+               <lb xml:id="p001_r_2_tl_47"/>Tage Urlaub zu geben, und mich, ihn auf der Wüsten
+               <milestone unit="textregion" xml:id="p001_r_3"/>
+               <lb xml:id="p001_r_3_tl_1" break="no"/>fahrt nach Jerusalem zu begleiten. Während ich dann 
+               <lb xml:id="p001_r_3_tl_2"/>in der Zionshalle das Brahms-Konzert hörte, aß Paul 
+               <lb xml:id="p001_r_3_tl_3"/>mit seiner Jugendfreundin zu Abend. Als ich, nach dem 
+               <lb xml:id="p001_r_3_tl_4"/>Konzert, zu ihnen stieß, hatte Paul gerade eine Flasche 
+               <lb xml:id="p001_r_3_tl_5"/>auf dem Berge Karmel gereiften Rotweins bestellt und 
+               <lb xml:id="p001_r_3_tl_6"/>sie wärmen lassen wie einen echten Burgunder. Und 
+               <lb xml:id="p001_r_3_tl_7"/>Paul erzählte, – ich wußte schon, wie er erzählen 
+               <lb xml:id="p001_r_3_tl_8"/>konnte, aus einem Foxtrott machte er einen ekstatischen 
+               <lb xml:id="p001_r_3_tl_9"/>Indianertanz, aus einer Regennacht eine von Tropen 
+               <lb xml:id="p001_r_3_tl_10" break="no"/>stille erhellte Mondnacht und aus einem Schluck Whisky 
+               <lb xml:id="p001_r_3_tl_11"/>eine Orgie. Amerikanische Landstraßen in Georgia, 
+               <lb xml:id="p001_r_3_tl_12"/>seiner Heimat, wurden, wenn er so erzählte, die letzten 
+               <lb xml:id="p001_r_3_tl_13"/>Landstraßen der Welt, – und einer herrlichen, trunke 
+               <lb xml:id="p001_r_3_tl_14" break="no"/>nen, in Myriaden von Begeisterungen wie in Milch 
+               <lb xml:id="p001_r_3_tl_15" break="no"/>straßen gebadeten Welt. Mein Freund Paul! –</p>
+            <p>
+               <lb xml:id="p001_r_3_tl_16"/>Das Mädchen, Jean, schien mir auffallend hübsch. 
+               <lb xml:id="p001_r_3_tl_17"/>Sie trug ein leichtes, helles Sommerkleid und einen 
+               <lb xml:id="p001_r_3_tl_18"/>Blaufuchspelz um die Schultern. Als sie am nächsten 
+               <lb xml:id="p001_r_3_tl_19"/>Morgen im extrabestellten Autobus abfuhr, kauften 
+               <lb xml:id="p001_r_3_tl_20"/>Paul und ich ihr in aller Eile ein echtes Silberarmband, 
+               <lb xml:id="p001_r_3_tl_21"/>schön ziseliert wie eine Damaszener Klinge, und mit 
+               <lb xml:id="p001_r_3_tl_22"/>Türkisen besetzt. Aber ich greife vor. Zusammen mit 
+               <lb xml:id="p001_r_3_tl_23"/>dem gewärmten Rotwein vom Berge Karmel erschien 
+               <lb xml:id="p001_r_3_tl_24"/>nämlich im verlassenen Eßsaal des Hotels, gegen Mit 
+               <lb xml:id="p001_r_3_tl_25" break="no"/>ternacht, eine der Pensionatslehrerinnen, um Jean in 
+               <lb xml:id="p001_r_3_tl_26"/>ihr eisgekühltes Schlafzimmer zu begleiten. Paul be 
+               <lb xml:id="p001_r_3_tl_27" break="no"/>eilte sich, er stammelte. "Wir haben, auf der Ausgra 
+               <lb xml:id="p001_r_3_tl_28" break="no"/>bung, einen ägyptischen Koch" sagte er, "der kann auch 
+               <lb xml:id="p001_r_3_tl_29"/>Irish Stew machen, jeden Morgen gibt es Bier und 
+               <lb xml:id="p001_r_3_tl_30"/>Tomatensaft, am Abend bringt der taubstumme Diener 
+               <lb xml:id="p001_r_3_tl_31"/>Fichtenholz aus Libanon für das Kaminfeuer, wir 
+               <lb xml:id="p001_r_3_tl_32"/>trinken Rhaki, am Sonntag Whisky, damit man weiß, 
+               <lb xml:id="p001_r_3_tl_33"/>daß Sonntag ist, und dreimal habe ich schon die Federn 
+               <lb xml:id="p001_r_3_tl_34"/>des Sofas durchgebrochen – Du weißt schon, wenn ich 
+               <lb xml:id="p001_r_3_tl_35"/>den Indianertanz tanze, springe ich auf alle Möbel – 
+               <lb xml:id="p001_r_3_tl_36"/>und der Grammophon geht auch, und junge Hunde 
+               <lb xml:id="p001_r_3_tl_37"/>haben wir, zwei Wochen alt." Jean hörte aufmerksam 
+               <lb xml:id="p001_r_3_tl_38"/>zu. "Es klingt herrlich", sagte sie, "dieses Wüsten 
+               <lb xml:id="p001_r_3_tl_39" break="no"/>leben in Syrien." Paul bat: "Es ist kein Wüsten 
+               <lb xml:id="p001_r_3_tl_40" break="no"/>leben, – wir haben grünen Rasen gesät im Hof, und 
+               <lb xml:id="p001_r_3_tl_41"/>meine Schädel solltest Du sehen, und abends den Blick 
+               <lb xml:id="p001_r_3_tl_42"/>über die Ebene. Ach, bin glücklich, daß Du gekom- 
+               <lb xml:id="p001_r_3_tl_43"/>men bist! – Du wirst doch wiederkommen, jetzt, nach 
+               <lb xml:id="p001_r_3_tl_44" break="no"/>dem Du alles weißt?</p>
+            <p>
+               <lb xml:id="p001_r_3_tl_45"/>Jean verließ dann den Saal, und Paul und ich 
+               <lb xml:id="p001_r_3_tl_46"/>blieben noch lange sitzen und tranken den Rotwein, den 
+               <lb xml:id="p001_r_3_tl_47"/>der arabische Kellner beinahe in einen Glühwein ver¬
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0424_002.tif"/>
+            <milestone unit="textregion" xml:id="p002_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_r_tl_1" break="no"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p002_r_tl_1" break="no"/>wandelt hatte. Dann, am nächsten Tage, kauften wir 
+               <lb xml:id="p002_r_tl_2"/>das Damaszener Armband und fuhren sicher 20 Stun 
+               <lb xml:id="p002_r_tl_3" break="no"/>den durch die uferlose Wüste, um auf unsere Ausgra 
+               <lb xml:id="p002_r_tl_4" break="no"/>bung zurückzugelangen.</p>
+            <p>
+               <lb xml:id="p002_r_tl_5"/>Vielleicht sitzt Paul jetzt noch dort, zwischen seinen 
+               <lb xml:id="p002_r_tl_6"/>Schädelhügeln, vielleicht mit den gleichen Whiskyflaschen, 
+               <lb xml:id="p002_r_tl_7"/>den gleichen alten Khakihosen und ungeschorenen Haaren 
+               <lb xml:id="p002_r_tl_8"/>irgendwo in Afrika. Geheiratet hat er jedenfalls nicht – 
+               <lb xml:id="p002_r_tl_9"/>und jedenfalls hat das Mädchen Jean nach ihrer Welt 
+               <lb xml:id="p002_r_tl_10" break="no"/>reise geheiratet.</p>
+            <p>
+               <lb xml:id="p002_r_tl_11"/>Ich weiß auch gar nicht, warum ich mich jetzt, nach 
+               <lb xml:id="p002_r_tl_12"/>mehreren Jahren, plötzlich an Syrien und Jerusalem 
+               <lb xml:id="p002_r_tl_13"/>erinnere. Es ist Juli 1940, Hitze in New York, ich 
+               <lb xml:id="p002_r_tl_14"/>wohne im Plaza-Hotel, warte täglich dreimal auf die 
+               <lb xml:id="p002_r_tl_15"/>Zeitungen aus Europa. Ich muß darüber nachdenken, 
+               <lb xml:id="p002_r_tl_16"/>ob man als junger, zufällig hierher verschlagener Euro 
+               <lb xml:id="p002_r_tl_17" break="no"/>päer in Amerika leben könnte. In einem fortschritt 
+               <lb xml:id="p002_r_tl_18" break="no"/>lichen, reichen Land, mit Städten, Flugzeugverbindun 
+               <lb xml:id="p002_r_tl_19" break="no"/>gen, Universitäten, einem Land, das vielleicht die ein 
+               <lb xml:id="p002_r_tl_20" break="no"/>zige große Demokratie der Welt sein wird, einem Land 
+               <lb xml:id="p002_r_tl_21"/>jenseits des Ozeans, das aber ein riesiger, sozusagen 
+               <lb xml:id="p002_r_tl_22"/>autarker Kontinent ist – warum sollte man hier nicht 
+               <lb xml:id="p002_r_tl_23"/>leben können? Habe ich nicht, auf vielen Reisen nach 
+               <lb xml:id="p002_r_tl_24"/>Osten und Westen, gelernt, daß der Mensch beinahe 
+               <lb xml:id="p002_r_tl_25"/>überall leben kann, daß es für dieses bißchen Leben 
+               <lb xml:id="p002_r_tl_26"/>wenig braucht, und viel, nämlich das bißchen nicht zu 
+               <lb xml:id="p002_r_tl_27"/>benennender Hoffnung, eine Art von himmlischer 
+               <lb xml:id="p002_r_tl_29"/>Speise? – Oder sollte es daran liegen, daß ich nur 
+               <lb xml:id="p002_r_tl_28"/>deutsch zu schreiben verstehe, auf englisch aber eitel und 
+               <lb xml:id="p002_r_tl_30"/>geläufig daherrede, die Fremdsprache mißbrauche und 
+               <lb xml:id="p002_r_tl_31"/>mich einsam fühle, – oder ist es vielmehr, weil mich 
+               <lb xml:id="p002_r_tl_32"/>dieses Plaza-Hotel an das Palace, das Palace an ein 
+               <lb xml:id="p002_r_tl_33"/>anderes Ritz erinnert, – diese großartige Stadt New 
+               <lb xml:id="p002_r_tl_34"/>York an alle wachsenden Großstädte (ja, mindestens die 
+               <lb xml:id="p002_r_tl_35"/>Vororte von New York, Chicago, Bombay und Bir 
+               <lb xml:id="p002_r_tl_36" break="no"/>mingham haben eine fatale Aehnlichkeit!), – weil ich 
+               <lb xml:id="p002_r_tl_37"/>in den tiefen Straßenschächten und zwischen den die 
+               <lb xml:id="p002_r_tl_38"/>Augen automatisch anziehenden Verkehrslichtern, in 
+               <lb xml:id="p002_r_tl_39" break="no"/>mitten dieser in ihrer Art perfekten organisatorischen 
+               <lb xml:id="p002_r_tl_40"/>Ordnung, nur noch ein perfekt organisiertes und reagie 
+               <lb xml:id="p002_r_tl_41" break="no"/>rendes Lebewesen bin – und dieser Fähigkeiten müde? 
+               <lb xml:id="p002_r_tl_42"/>Eines Abends verließ ich das Plaza, zunächst, um mei 
+               <lb xml:id="p002_r_tl_43" break="no"/>nen Hund ein wenig spazieren zu führen, und dann, 
+               <lb xml:id="p002_r_tl_44"/>um einen wichtigen Besuch und nachher einige Besor 
+               <lb xml:id="p002_r_tl_45" break="no"/>gungen zu machen. Zwischen dem Eingang des Plaza 
+               <lb xml:id="p002_r_tl_46"/>und der berühmten "Fifth Avenue" befindet sich ein 
+               <lb xml:id="p002_r_tl_47"/>kleines Viereck mit einem Brunnen, ein paar sehr dürs 
+               <lb xml:id="p002_r_tl_48" break="no"/>tigen Blumenbeeten und einem rings um den Brunnen 
+               <lb xml:id="p002_r_tl_49"/>laufenden Asphaltweg für Fußgänger, Hundebesitzer,
+               <milestone unit="textregion" xml:id="p002_r_2"/>
+               <lb xml:id="p002_r_2_tl_1"/>Gouvernanten und die ihnen anvertrauten Kinder. Ich 
+               <lb xml:id="p002_r_2_tl_2"/>ging langsam über diesen Platz, den Hund an der Leine, 
+               <lb xml:id="p002_r_2_tl_3"/>und hörte hinter mir eine Stimme. "Jst dieser Hund 
+               <lb xml:id="p002_r_2_tl_4"/>ein Chow?" Ich drehte mich um. "Ja", sagte ich, 
+               <lb xml:id="p002_r_2_tl_5"/>"das ist ein echter Chow." Auf dem Brunnenabsatz 
+               <lb xml:id="p002_r_2_tl_6"/>saß ein Mann in ziemlich abgetragenen Kleidern, mit 
+               <lb xml:id="p002_r_2_tl_7"/>blonden Haaren, die vielleicht schon etwas grau waren, 
+               <lb xml:id="p002_r_2_tl_8"/>und sehr klaren, hellen, wie von der Sonne und von 
+               <lb xml:id="p002_r_2_tl_9"/>Salzwasser gebleichten Augen. "In China und in der 
+               <lb xml:id="p002_r_2_tl_10"/>äußeren Mangolei heißen diese Hunde anders", sagte 
+               <lb xml:id="p002_r_2_tl_11"/>der Mann. Jch setzte mich neben ihn, ohne irgend 
+               <lb xml:id="p002_r_2_tl_12"/>etwas zu überlegen, und obwohl ich eigentlich für 
+               <lb xml:id="p002_r_2_tl_13"/>meine Verabredung verspätet war. "Woher wissen Sie, 
+               <lb xml:id="p002_r_2_tl_14"/>wie man die Chows in der Mongolei nennt?" fragte 
+               <lb xml:id="p002_r_2_tl_15"/>ich. Der Mann antwortete, er verstehe chinesisch und 
+               <lb xml:id="p002_r_2_tl_16"/>er habe viele solche Hunde dort in China gesehen. Er 
+               <lb xml:id="p002_r_2_tl_17"/>habe 36,000 Meilen zu Fuß zurückgelegt, auf den 
+               <lb xml:id="p002_r_2_tl_18"/>Straßen Chinas, in den mongolischen Wüsten, auf den 
+               <lb xml:id="p002_r_2_tl_19"/>endlosen Strecken zwischen indischen Städten, in Afrika 
+               <lb xml:id="p002_r_2_tl_20"/>und Australien,  – am meisten aber in China. "Jch 
+               <lb xml:id="p002_r_2_tl_21"/>war nie in der Mongolei, ich bin nie weitergekommen 
+               <lb xml:id="p002_r_2_tl_22"/>als bis an den Rand von Afghanistan-Turkestan" sagte 
+               <lb xml:id="p002_r_2_tl_23"/>ich. "Jch bin sieben Jahre lang gegangen", sagte mir 
+               <lb xml:id="p002_r_2_tl_24"/>der Mann, "ich war zu alt, um eine gute Stelle zu be 
+               <lb xml:id="p002_r_2_tl_25" break="no"/>kommen, da dachte ich, es würde ebensogut sein, die 
+               <lb xml:id="p002_r_2_tl_26"/>Welt einmal von innen zu sehen." "Und wie gefällt 
+               <lb xml:id="p002_r_2_tl_27"/>Ihnen nun New York?" – "Die gewaltigste Stadt der 
+               <lb xml:id="p002_r_2_tl_28"/>Welt", – "aber es ist unerträglich", sagte ich, und 
+               <lb xml:id="p002_r_2_tl_29"/>schämte mich sofort, denn was heißt es, "unerträglich". 
+               <lb xml:id="p002_r_2_tl_30"/>Der Mann antwortete aber freundlich. "Sie werden 
+               <lb xml:id="p002_r_2_tl_31"/>eines Tages auch die Mangolei sehen", sagte er, – "wer 
+               <lb xml:id="p002_r_2_tl_32"/>einmal die fernen Horizonte gesucht hat, wird immer 
+               <lb xml:id="p002_r_2_tl_33"/>darnach suchen. Aber reisen Sie ohne Geld. Gehen 
+               <lb xml:id="p002_r_2_tl_34"/>Sie zu Fuß. Betteln Sie lieber, als in Luxuskabinen 
+               <lb xml:id="p002_r_2_tl_35"/>und Plazas zu wohnen. Nicht daß ich gute Betten und 
+               <lb xml:id="p002_r_2_tl_36"/>gutes Essen verachte, aber es kostet zu viel, das gute 
+               <lb xml:id="p002_r_2_tl_37"/>Leben. Was ich nun in sieben Jahren gesehen habe – 
+               <lb xml:id="p002_r_2_tl_38"/>um welchen Preis könnte ich es hergeben zu?"</p>
+            <p>
+               <lb xml:id="p002_r_2_tl_39"/>Ich hörte ihm kaum zu. Der Abend war herein 
+               <lb xml:id="p002_r_2_tl_40" break="no"/>gebrochen, ich wußte kaum mehr wo ich mich befand. 
+               <lb xml:id="p002_r_2_tl_41"/>Dann dachte ich plötzlich daran, daß ich mitten in New 
+               <lb xml:id="p002_r_2_tl_42"/>York sei, vor dem Plaza-Hotel – und ob wohl meine 
+               <lb xml:id="p002_r_2_tl_43"/>Bekannte, eine reiche Amerikanerin, mit der ich zu 
+               <lb xml:id="p002_r_2_tl_44"/>Mittag gegessen hatte, sich auch auf eine Brunnenstufe 
+               <lb xml:id="p002_r_2_tl_45"/>setzen würde neben einen sogenannten Landstreicher. 
+               <lb xml:id="p002_r_2_tl_46"/>Natürlich nicht, – ich lachte hell heraus. Dann sah ich 
+               <lb xml:id="p002_r_2_tl_47"/>auf die Uhr und dachte, daß die Abendzeitungen schon 
+               <lb xml:id="p002_r_2_tl_48"/>vor 20 Minuten eingetroffen sein mußten. Mit den 
+               <lb xml:id="p002_r_2_tl_49"/>Nachrichten aus aller Welt.</p>
+         </div>
+      </body>
+   </text>
+</TEI>
