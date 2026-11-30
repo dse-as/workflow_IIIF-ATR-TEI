@@ -46,16 +46,35 @@ def load_secrets():
         raise
 
 def authenticate_with_transkribus(creds):
-    """Authenticate and create a session with Transkribus."""
+    """Authenticate using OpenID Connect."""
     global session
+
+    auth_url = (
+        "https://account.readcoop.eu/auth/realms/readcoop/"
+        "protocol/openid-connect/token"
+    )
+
+    response = requests.post(
+        auth_url,
+        data={
+            "grant_type": "password",
+            "client_id": "transkribus-api-client",
+            "username": creds["username"],
+            "password": creds["password"],
+        },
+        timeout=30
+    )
+
+    response.raise_for_status()
+
+    token = response.json()["access_token"]
+
     session = requests.Session()
-    try:
-        response = session.post('https://transkribus.eu/TrpServer/rest/auth/login', data=creds)
-        response.raise_for_status()
-        logging.info("Successfully authenticated with Transkribus.")
-    except requests.exceptions.RequestException as e:
-        logging.error(f"Authentication failed: {e}")
-        raise
+    session.headers.update({
+        "Authorization": f"Bearer {token}"
+    })
+
+    logging.info("Successfully authenticated with Transkribus.")
 
 def iiif_manifest(url):
     """Fetch the IIIF manifest data."""
