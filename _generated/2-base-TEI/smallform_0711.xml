@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="smallform_0711" type="dseas-smallform" xml:base="https://annemarie-schwarzenbach.ch/smallform_0711#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>smallform_0711</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl corresp="smallform_0711">
+               <persName key="person_0082" type="author">Schwarzenbach, Annemarie (1908-1942)</persName>
+               <bibl>
+                  <title level="j"/>
+                  <date/>
+                  <biblScope/>
+               </bibl>
+            </bibl>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="smallform_0711_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="smallform">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_l"/>[Kreuzchen] A. Clark Schwarzenbach [ab hier mit schwarzer Tinte ergänzt. Ein steht über "bach"] Ein Farmhaus in <del rend="overstrike">Tennesse u.</del>
+               <lb xml:id="p001_tr_2_tl_3"/>und die Arbeiter u. Farmer der Tennessee Berge. 
+               <lb xml:id="p001_tr_2_tl_2"/>([?]) [Durchgestrichene Ergänzung in Klammern. Mit Bleistift geschrieben] 
+               <lb xml:id="p001_tr_2_tl_4"/>"Holzfaeller, Bergarbeiter, Bauern, – und ein Farmhaus in den Bergen von Tennessee"</p>
+            <p>
+               <lb xml:id="p001_tr_2_tl_5"/>Während ein Neger in zerrissenen blauen Baumwollhosen die Scheibe mei 
+               <lb xml:id="p001_tr_2_tl_6" break="no"/>nes Fordwagens reinigt,und der Schlauch langsam den Benzinbehälter füllt, 
+               <lb xml:id="p001_tr_2_tl_7"/><del rend="overstrike">fährt</del> [add inline: biegt] eine Limousine in scharfem Bogen zur Tankstelle ein, prallt gegen 
+               <lb xml:id="p001_tr_2_tl_8"/>die Stossfänger meines Wagens, hält mit kreischenden Bremsen. Dröhnendes 
+               <lb xml:id="p001_tr_2_tl_9"/>Gelächter, als der Nigger erschrocken zur Seite springt, und aus der Limou 
+               <lb xml:id="p001_tr_2_tl_10" break="no"/>sine steigen fünf, sechs, sieben Burschen in städtischen Anzügen, die Hüte 
+               <lb xml:id="p001_tr_2_tl_11"/>schief überm Ohr, die Krawatten locker. "Heh, Nigger!" – Sie schauen sich die 
+               <lb xml:id="p001_tr_2_tl_12"/>Washington-Nummer meines Wagens an, – "kannst Du uns nicht vor dieser 
+               <lb xml:id="p001_tr_2_tl_13"/>Yankee-Touristin bedienen? Wir haben es eilig – " Noch bevor der Neger ant 
+               <lb xml:id="p001_tr_2_tl_14" break="no"/>worten kann, kommt der Besitzer der Tankstelle aus dem Bureau, schiebt sich 
+               <lb xml:id="p001_tr_2_tl_15"/>zwischen die betrunkenen Burschen, und frägt[sic]: "Jnr seid wohl aus Chatta 
+               <lb xml:id="p001_tr_2_tl_16" break="no"/>nooga? Willkommen in Monteagle, – kann ich etwas für Euch tun?" – Die höfli 
+               <lb xml:id="p001_tr_2_tl_17" break="no"/>chen Formeln stimmen nicht ganz mit dem ruhig-drohenden Ton seiner Stim 
+               <lb xml:id="p001_tr_2_tl_18" break="no"/>me überein. – Einer der Burschen tritt vor. "Wir sind von der "Amerikani 
+               <lb xml:id="p001_tr_2_tl_19" break="no"/>schen Legion" "[sic]erklärt er herausfordernd, "und wir haben hier oben geschäft 
+               <lb xml:id="p001_tr_2_tl_20" break="no"/>lich zu tun. Kann uns jemand sagen, wo die 'Highlander Folk School' ist?" 
+               <lb xml:id="p001_tr_2_tl_21"/>Jch horche auf, – die 'Hochländer Schule' bei Monteagle im Staate Tennessee 
+               <lb xml:id="p001_tr_2_tl_22"/>ist mein heutiges Ziel, ich habe den Brief von der 'Liga für bürgerliche 
+               <lb xml:id="p001_tr_2_tl_23"/>Freiheiten' in der Tasche, der mich dort einführen soll.</p>
+            <p>
+               <lb xml:id="p001_tr_2_tl_24"/>"Was wollt Jhr in der Schule?" – Als der Mann von der Tankstelle die Frage 
+               <lb xml:id="p001_tr_2_tl_25"/>stellt, haben sich schon ein paar Leute von der Strasse angesammelt und 
+               <lb xml:id="p001_tr_2_tl_26"/>beobachten stumm zuwartend die Legionäre. "Was wir dort zu tun haben, geht 
+               <lb xml:id="p001_l_1"/>Dich nichts an. Aber wenn Du es wissen willst: Sie sind Rote<del rend="overstrike">, Kommunisten</del>, 
+               <lb xml:id="p001_tr_2_tl_29"/>und schaden dem Ansehen von Monteagle. Wir werden ein paar Revolver auf 
+               <lb xml:id="p001_tr_2_tl_30"/>sie abschiessen, um sie aus ihrem Nest zu treiben. Kann Einer von Euch 
+               <lb xml:id="p001_tr_2_tl_31"/>uns den Weg zeigen?" – "Sicher können wir das, wenn wir wollen," – der Mann, 
+               <lb xml:id="p001_tr_2_tl_32"/>der ihnen jetzt antwortet, ist ein "Lumberjack", ein Holzfäller in blauem 
+               <lb xml:id="p001_tr_2_tl_33"/>Overall.</p>
+            <p>
+               <lb xml:id="p001_tr_2_tl_34"/>[Photos: betitelt: South Parks Serial ? 
+               <lb xml:id="p001_l_3"/>waren bei diesem Bericht] [?] [in blauer Schrift, eckige Klammern auch im Original, fremde Hand?]</p>
+            <p>
+               <lb xml:id="p001_l_2"/>Photomateria zu diesem Bericht kan[n] ich ergänzen! –</p>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">[Bemerkung mit Bleistift]</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>– 2 
+               <lb xml:id="p002_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p002_tr_1_tl_2"/>und schkutzigem[sic] Wollsweater." Aber wir würden es Euch nicht raten, hi 
+               <lb xml:id="p002_tr_1_tl_3" break="no"/>naufzugehen." – Der Legionär wirft sich in die Brust. "Du stimmst also mit 
+               <lb xml:id="p002_tr_1_tl_4"/>den Kommunisten überein, wie?" fragt er, "Jhr seid wohl alle rot, hier 
+               <lb xml:id="p002_l"/>oben?" – "Nein", antwortet der "Lumberjack", – "wir sind keine Kommunisten. 
+               <lb xml:id="p002_tr_1_tl_7"/>Und ob die Burschen von der Schule Kommunisten sind, weiss ich nicht. 
+               <lb xml:id="p002_tr_1_tl_8"/>Jch weiss nur, dass sie nette Leute sind. Und ich rate Euch davon ab, zur 
+               <lb xml:id="p002_tr_1_tl_9"/>Schule hinaufzugehen. Jch rate Euch ab, das ist alles."– Der Legionär wen 
+               <lb xml:id="p002_tr_1_tl_10" break="no"/>det sich wieder an den Besitzer der Tankstelle. "Was meinst Du dazu?" 
+               <lb xml:id="p002_tr_1_tl_11"/>fragt er, "wirst Du mit uns hinaufgehen?" – Der Mann nickt gemütlich. 
+               <lb xml:id="p002_tr_1_tl_12"/>"Sicher komme ich hinauf. Und mit mir diese Leute da, und hundert andere. 
+               <lb xml:id="p002_tr_1_tl_13"/>Du kannst sicher sein, dass wir vor Euch bei der Schule <del rend="overstrike">ankomm</del> sind, – und 
+               <lb xml:id="p002_tr_1_tl_14"/>schiessen können wir auch, wenn es nötig ist." – Die Männer hinter ihm 
+               <lb xml:id="p002_tr_1_tl_15"/>brechen in Gelächter aus. Und selten habe ich sieben Leute so schnell 
+               <lb xml:id="p002_tr_1_tl_16"/>in einer Limousine verschwinden sehen, wie die Legionäre, die einen Augen 
+               <lb xml:id="p002_tr_1_tl_17" break="no"/>blick später ihren Wagen kehren und in der Richtung nach Chattanooga 
+               <lb xml:id="p002_tr_1_tl_18"/>davon fahren.</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_19"/>"Sie waren betrunken" erklärt mir der Mann von der Tankstelle, – und das 
+               <lb xml:id="p002_tr_1_tl_20"/>bedeutet etwas im Staate Tennessee, wo Prohibition herrscht, und nur leich 
+               <lb xml:id="p002_tr_1_tl_21" break="no"/>tes Bier verkauft werden darf, – "Legionäre sind meistens betrunken, und 
+               <lb xml:id="p002_tr_1_tl_22"/>suchen Händel, wo immer sie hinkommen." – "Und wie ist es mit der 'Hochlän 
+               <lb xml:id="p002_tr_1_tl_23" break="no"/>der-Schule'? Würden Sie mir den Weg erklären?" – Bei einer Tasse Kaffee im 
+               <lb xml:id="p002_tr_1_tl_24"/>Drugstore neben der Tankstelle erzählt mir der Mann, was er und die Leute 
+               <lb xml:id="p002_tr_1_tl_25"/>von Monteagle über die Schule denken. "Jch glaube, man nennt es eine Arbei 
+               <lb xml:id="p002_tr_1_tl_26" break="no"/>terschule" sagt er – "einer der Lehrer, My[add abofe: i]les Horton, ist gleichzeitig ein 
+               <lb xml:id="p002_tr_1_tl_27"/>Organisator für CJO,und <del rend="overstrike">hat</del> [add above: ist] jetzt sechs Monate unten im Süden für die 
+               <lb xml:id="p002_tr_1_tl_28"/>Jndustrie-Organisation der Textil-Arbeiter tätig gewesen. Das ist keine 
+               <lb xml:id="p002_tr_1_tl_29"/>leichte Aufgabe, und wer Angst vor Revolvern, Polizei und Gefängnis hat, 
+               <lb xml:id="p002_tr_1_tl_30"/>soll lieber die Finger davon lassen. Aber My[add above:i]les gehört nicht zu der Sorte 
+               <lb xml:id="p002_tr_1_tl_31"/>von Leuten, die Angst haben. Ein anderer von den Lehrern ist Teffi. Ei¬
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p003" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0003.jpg"/>
+            <milestone unit="textregion" xml:id="p003_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p003_tr_1_tl_1" break="no"/>– 3 – 
+               <lb xml:id="p003_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p003_tr_1_tl_2"/>weit durch den Wald, wenn er zum Tanz ruft. Jeden Freitag haben sie den 
+               <lb xml:id="p003_tr_1_tl_3"/>alten John Henry Jones oben in der Schule, den besten Fidler der Gegend, 
+               <lb xml:id="p003_tr_1_tl_4"/>und seinen Enkel, der Guitarre spielt. Und die Farmer, und die Grubenarbei 
+               <lb xml:id="p003_tr_1_tl_5" break="no"/>ter von Palmer und die Holzfäller, und wir von der Stadt, – wir gehen alle 
+               <lb xml:id="p003_tr_1_tl_6"/>hin und tanzen "Square-dances". Teffi ist der Ansager. Und er schwingt die 
+               <lb xml:id="p003_tr_1_tl_7"/>Mädchen herum wie kein Anderer!" –</p>
+            <p>
+               <lb xml:id="p003_tr_1_tl_8"/>Dann erklärt er mir den Weg: links über das Bahngeleise, anderthalb Mei 
+               <lb xml:id="p003_tr_1_tl_9" break="no"/>len durch den Wald bis zu einem kleinen Holzhaus, mit der Aufschrift 
+               <lb xml:id="p003_tr_1_tl_10"/>'Schule', dort links abbiegen. Etwa das vierte Haus an diesem Feldweg ist 
+               <lb xml:id="p003_tr_1_tl_11"/>die 'Highlander Folk School.</p>
+            <p>
+               <lb xml:id="p003_tr_1_tl_12"/>Die Erklärung ist exakt, aber es ist inzwischen Nacht geworden, Nebel 
+               <lb xml:id="p003_tr_1_tl_13"/>liegt über den Hecken des Feldwegs, die Häuser sind unsichtbar. Jch folge 
+               <lb xml:id="p003_tr_1_tl_14"/>dem ersten Licht, gerate an die mit Moskitodraht vergitterte Türe einer 
+               <lb xml:id="p003_tr_1_tl_15"/>Holzhütte, auf der "Terrasse" schwingt eine Hängebank an knarrenden Ket 
+               <lb xml:id="p003_tr_1_tl_16" break="no"/>ten friedlich auf und ab. Durch die Türe sieht man direkt in die einzige 
+               <lb xml:id="p003_tr_1_tl_17"/>Stube des Häuschens, – und ich zögere, einzutreten: Beim Licht einer Petrol 
+               <lb xml:id="p003_tr_1_tl_18" break="no"/>lampe sitzt ein altes Ehepaar, offenbar betend, – die greisen Köpfe gesenkt 
+               <lb xml:id="p003_tr_1_tl_19"/>über eine aufgeschlagene Bibel. Als ich schliesslich anklopfe, um nach dem 
+               <lb xml:id="p003_tr_1_tl_20"/>Weg zu fragen, springt der Alte eilig auf, kommt zur Türe, und weist mit 
+               <lb xml:id="p003_tr_1_tl_21"/>der Hand nach rechts." Sie sind unsere Nachbarn, die Leute von der 'Schule['] 
+               <lb xml:id="p003_tr_1_tl_22"/>erklärt er, – "meine Tochter ist heute abend dort und tanzt. Jawohl, sie sind 
+               <lb xml:id="p003_tr_1_tl_23"/>gottlose Leute und tanzen!" – "Wir haben auch getanzt, als wir jung waren" 
+               <lb xml:id="p003_tr_1_tl_24"/>murmelt die Greisin, die bei der Bibel sitzen geblieben ist. Jch sehe mich 
+               <lb xml:id="p003_tr_1_tl_25"/>im Raum um, – ein Tisch, zwei Schaukelstühle, ein grosses <PAGE tag="continued">mit einer gestrick</PAGE>
+               <lb xml:id="p003_tr_1_tl_26"/><PAGE tag="continued">ten Decke</PAGE> eisernes Bett, und ein länglicher, gelb bemalter Gegenstand, den 
+               <lb xml:id="p003_tr_1_tl_27"/>ich zuerst für einen Sarg, dann für eine Badewanne halte. "Es ist mein 
+               <lb xml:id="p003_tr_1_tl_28"/>Sarg" erklärt der Alte, der meinem Blick gefolgt ist, – ich habe ihn wasser 
+               <lb xml:id="p003_tr_1_tl_29" break="no"/>dicht [Hyphen ergänzt] streichen lassen, damit ich [sic: ihn] in der Zwischenzeit als Badewanne be 
+               <lb xml:id="p003_tr_1_tl_30" break="no"/>nutzen kann." – Etwas verstört, verlasse ich das fromme Haus, – und finde
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p004" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0004.jpg"/>
+            <milestone unit="textregion" xml:id="p004_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p004_tr_1_tl_1"/>– 4 – 
+               <lb xml:id="p004_tr_2_tl_1"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p004_tr_2_tl_1"/>endlich das alte Gartentor, und das einfache Farmhaus aus Holz, mit seinen 
+               <lb xml:id="p004_tr_2_tl_2"/>grossen, hell erleuchtete<del rend="overstrike">t</del>n Fenstern, – – die 'Highlander Folk School'. 
+               <lb xml:id="p004_tr_2_tl_3"/>– Als ich das Wohnzimmer betrete, schlägt mir die angenehme Wärme eines 
+               <lb xml:id="p004_tr_2_tl_4"/>grossen Kaminfeuers entgegen. Myles Horton raucht seine Pfeife, Ruby, eine 
+               <lb xml:id="p004_tr_2_tl_5"/>junge Soziologin, <del rend="overstrike">von e</del> Lehrerin an einem der besten Mädchen-Colleges 
+               <lb xml:id="p004_tr_2_tl_6"/>Amerikas, liest eine Arbeiter-Zeitung, und wählt von Zeit zu Zeit leise 
+               <lb xml:id="p004_tr_2_tl_7"/>stöhnend in einem Stoss von politischen Wochenblättern, offiziellen Ge 
+               <lb xml:id="p004_tr_2_tl_8" break="no"/>werkschafts-Organen der "CJO", der "Vereinigten Bergarbeiter", der 
+               <lb xml:id="p004_tr_2_tl_9"/>"Southern Tenant<del rend="overstrike">s</del> Farmers Union", – sie ist hier, um einem Sechs Wochen- 
+               <lb xml:id="p004_tr_2_tl_10"/>Kurs über die amerikanische Arbeiterbewegung zu folgen, und tut ihr 
+               <lb xml:id="p004_tr_2_tl_11"/>Bestes, um sich dem Stil der Schule, und den kameradschaftlich-männlichen 
+               <lb xml:id="p004_tr_2_tl_12"/>Ton ihrer neuen Umgebung anzupassen. Ein wenig abseits, unbeschäftigt, 
+               <lb xml:id="p004_tr_2_tl_13"/>mit starren, übermüdeten, vom Feuer geblendeten Augen, sitzt "Spright", – 
+               <lb xml:id="p004_tr_2_tl_14"/>ein Junge, dessen wahren Namen ich nicht erfahren habe, und der nicht als 
+               <lb xml:id="p004_tr_2_tl_15"/>Lehrer oder Schüler hierhergekommen ist, sondern als Flüchtling. Er war 
+               <lb xml:id="p004_tr_2_tl_16"/>Kettensträfling, wegen keines anderen Verbrechens, als weil er in Memphis 
+               <lb xml:id="p004_tr_2_tl_17"/>die Jndustrie-Arbeiter organisierte. Die "CJO" kaufte ihn frei, aber er 
+               <lb xml:id="p004_tr_2_tl_18"/>musste den Staat verlassen, und kam in die "Highlander Folk School", um 
+               <lb xml:id="p004_tr_2_tl_19"/>in Sicherheit und in der Ruhe des abgelegenen Berglands Kräfte zu sam 
+               <lb xml:id="p004_tr_2_tl_20" break="no"/>meln und sich darüber klar zu werden, ob er<del rend="overstrike">, i </del>nach Memphis zurück gehen 
+               <lb xml:id="p004_tr_2_tl_21"/>wolle. "Man kennt ihn dort", erklärt mir Myles in seiner ruhigen und freund 
+               <lb xml:id="p004_tr_2_tl_22" break="no"/>lichen Art, "– und er weiss genau, dass er – falls er zurück geht – seines Le 
+               <lb xml:id="p004_tr_2_tl_23" break="no"/>bens nicht sicher ist, und dass sein Körper eines Tages den Mississipi[sic] 
+               <lb xml:id="p004_tr_2_tl_24"/>hinabrollen wird ..." – Man lässt Spright in Frieden, – er schläft viel, geht 
+               <lb xml:id="p004_tr_2_tl_25"/>im Herbstwald spazieren, melkt morgens und abends die einzige Kuh, welche 
+               <lb xml:id="p004_tr_2_tl_27"/>die Schule besitzt, (ihr Name ist 'Hoboken' ...), – und <del rend="overstrike">nimmt</del> [add above: verabschiedet sich] eines Abends 
+               <lb xml:id="p004_tr_2_tl_28"/><del rend="overstrike">Abschied</del>, im städtischen Anzug, mit gepackter Handtasche. "Jch nehme den 
+               <lb xml:id="p004_tr_2_tl_29"/>Autobus nach Chattanooga" erklärt er einfach, – "die Gewerkschaft dort 
+               <lb xml:id="p004_tr_2_tl_30"/>wird mir sagen, wohin ich zu gehen habe...".</p>
+            <pb xml:id="p005" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0005.jpg"/>
+            <milestone unit="textregion" xml:id="p005_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p005_tr_1_tl_1"/>– 5 –</p>
+            <p>
+               <lb xml:id="p005_tr_1_tl_2"/>– Neue Gäste kommen, – und obwohl das eigentliche "Semester" noch nicht 
+               <lb xml:id="p005_tr_1_tl_3"/>begonnen hat, ist ein Teil der Betten in 'Highlander Folk School' immer 
+               <lb xml:id="p005_tr_1_tl_4"/>besetzt. Das alte Farmhaus scheint so etwas wie ein Zuhause und <del rend="overstrike">sichrere</del>
+               <lb xml:id="p005_tr_1_tl_5"/>sicherer Hafen zu sein, – für alle Verfolgten, alle Wissensdurstigen, alle 
+               <lb xml:id="p005_tr_1_tl_6"/>zuverlässigen Freunde der Arbeiterbewegung. Ueber Wochenende kommen drei 
+               <lb xml:id="p005_tr_1_tl_7"/>Mädchen, – alle drei Organisatorinnen für CJO, alle drei jung, mutig, ent 
+               <lb xml:id="p005_tr_1_tl_8" break="no"/>schlossen, und ihrer Verantwortung bewusst. Alle drei waren, natürlich, 
+               <lb xml:id="p005_tr_1_tl_9"/>selber Arbeiterinnen, und kennen die Verhältnisse in den Textilfabriken, 
+               <lb xml:id="p005_tr_1_tl_10"/>Baumwollspinnerein- und -Webereien, und Bekleidungsfabriken, des amerika 
+               <lb xml:id="p005_tr_1_tl_11" break="no"/>nischen Südens. Sie wissen, dass im Süden Kapital investiert, Fabriken 
+               <lb xml:id="p005_tr_1_tl_12"/>errichtet werden, weil die Löhne niedriger sind, und das Proletariat nicht 
+               <lb xml:id="p005_tr_1_tl_13"/>organisiert ist. Sie wissen, dass dies der grosse Augenblick für das 
+               <lb xml:id="p005_tr_1_tl_14"/>"gemeine Volk" der Südstaaten ist, das in hoffnungsloser Armut lebt,– sei 
+               <lb xml:id="p005_tr_1_tl_15"/>es auf den Baumwoll-Plantagen, sei es in den Fabriken, – dass durch die 
+               <lb xml:id="p005_tr_1_tl_16"/>Jndustrialisation ein "klassenbewusstes" Proletariat entstehen wird, –das 
+               <lb xml:id="p005_tr_1_tl_17"/>es gilt, dieses Proletariat zu organisieren, und dann die Organisation 
+               <lb xml:id="p005_tr_1_tl_18"/>als Kampfmittel zu benützen. Sie wissen aber auch, dass sie, als Organisa 
+               <lb xml:id="p005_tr_1_tl_19" break="no"/>toren der verhassten "Jndustrie-Gewerkschaften" von John L. Lewis, nichts 
+               <lb xml:id="p005_tr_1_tl_20"/>anderes erwartet als Verfolgung, Gefängnis und Lebensgefahr. – Mary, eines 
+               <lb xml:id="p005_tr_1_tl_21"/>der Mädchen, die als Wochenend-Gäste in die Schule kamen, muss Montag 
+               <lb xml:id="p005_tr_1_tl_22"/>früh vor Gericht. Sie ist angeklagt, einen Polizisten mit einem Rasier 
+               <lb xml:id="p005_tr_1_tl_23" break="no"/>messer verwundet zu haben. Mary ist ein kleines, stilles Mädchen, das jeden 
+               <lb xml:id="p005_tr_1_tl_24"/>Blick mit einem gütigen Lächeln erwidert. Jhre Freundin Aline, die in 
+               <lb xml:id="p005_tr_1_tl_25"/>der Verhandlung als Zeugin auftreten soll, erklärt mir bitter: "Jch habe 
+               <lb xml:id="p005_tr_1_tl_26"/>diese Gerichtsverhandlungen mit ihren bösartigen Kreuzverhören so satt. 
+               <lb xml:id="p005_tr_1_tl_27"/>Jch weiss, wie sie es handhaben. Sie kaufen Zeugen. Und sie werden mich 
+               <lb xml:id="p005_tr_1_tl_28"/>fragen "Können Sie schwören, dass Mary D. kein Rasiermesser in ihrem Schuh 
+               <lb xml:id="p005_tr_1_tl_29"/>stecken hatte?" – Wenn ich antworte: "Ja, ich beschwöre es", – dann sagen sie
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p006" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0006.jpg"/>
+            <milestone unit="textregion" xml:id="p006_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p006_l"/>[gespiegelte Seite 5]</p>
+            <pb xml:id="p007" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0007.jpg"/>
+            <milestone unit="textregion" xml:id="p007_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p007_tr_1_tl_1"/>– 6 – 
+               <lb xml:id="p007_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p007_tr_1_tl_2"/>"Haben Sie sich während der Prügelei auf der Strasse gebückt, um nachzu 
+               <lb xml:id="p007_tr_1_tl_3" break="no"/>sehen, ob Jhre Freundin Mary ein Rasiermesser im Schuh stecken hatte?" 
+               <lb xml:id="p007_tr_1_tl_4"/>– Und wenn ich antworte: "Beschwören kann ich es nicht, – denn natürlich 
+               <lb xml:id="p007_tr_1_tl_5"/>habe ich mich während det[sic] Prügelei nicht gebückt, um nachzusehen, ob Mary 
+               <lb xml:id="p007_tr_1_tl_6"/>ein Rasiermesser im Schuh stecken hatte", – dann sagen sie: " – also geben 
+               <lb xml:id="p007_tr_1_tl_7"/>Sie zu, dass es möglich ist, das Mary ein Rasiermesser benützt hat..." – 
+               <lb xml:id="p007_tr_1_tl_8"/>Aline hat drei Jahre in einer <del rend="overstrike">Baumwoll</del>Bekleidungs-Fabrik gearbeitet. Sie 
+               <lb xml:id="p007_tr_1_tl_9"/>kann uns genau erzählen, wie sechzig Paar Baumwollhosen per Stunde ange 
+               <lb xml:id="p007_tr_1_tl_10" break="no"/>fertigt werden, und wie man sich fühlt, wenn man acht Stunden am langen 
+               <lb xml:id="p007_tr_1_tl_11"/>Tisch des neuen "Bidaux[sic]"-Systems gearbeitet hat, – einem System, das dem 
+               <lb xml:id="p007_tr_1_tl_12"/>Laufenden Band in den Ford- Auto-Fabriken gleicht, und dazu dient, die Ar 
+               <lb xml:id="p007_tr_1_tl_13" break="no"/>beitsleistung der einzelnen Arbeiter auf die Höchstgrenze zu steigern. 
+               <lb xml:id="p007_tr_1_tl_14"/>Aline ist etwa 24 Jahre alt. Sie hat blonde, gebrannte Locken, ein hüb 
+               <lb xml:id="p007_tr_1_tl_15" break="no"/>sches Gesicht, das gewöhnlich wäre ohne den tief ernsten, gleichzeitig 
+               <lb xml:id="p007_tr_1_tl_16"/>verächtlichen und strengen Ausdruck ihrer grauen Augen. Sie ist hart wie 
+               <lb xml:id="p007_tr_1_tl_17"/>ein amerikanischer Arbeiter von vierzig Jahren, und weise wie eine ameri 
+               <lb xml:id="p007_tr_1_tl_18" break="no"/>kanische Arbeiterin, die sieben Kinder geboren hat. Sie war im Gefängnis, 
+               <lb xml:id="p007_tr_1_tl_19"/>und sie hat in wenigen Tagen ein paar hundert Arbeiterinnen in einer 
+               <lb xml:id="p007_tr_1_tl_20"/>Fabrikstadt in North Carolina organisiert. Als sie mit ihrer kleinen 
+               <lb xml:id="p007_tr_1_tl_21"/>Freundin Mary in Monteagle den Autobus nach Chattanooga besteigt, – es ist 
+               <lb xml:id="p007_tr_1_tl_22"/>zehn Uhr abends, und am nächsten Vormittag müssen sie vor Gericht, – 
+               <lb xml:id="p007_tr_1_tl_23"/>sagt sie zu uns: "Good luck to you"...</p>
+            <p>
+               <lb xml:id="p007_tr_1_tl_24"/>Jnzwischen tanzen im langen Wohnraum der Schule die Farmer, die Grubenar 
+               <lb xml:id="p007_tr_1_tl_25" break="no"/>beiter und Holzfäller mit ihren Mädchen 'Square dances'. Schottisch oder 
+               <lb xml:id="p007_tr_1_tl_26"/>Polka, – was immer auch der Ursprung dieser alten Tänze sein mag, die 
+               <lb xml:id="p007_tr_1_tl_27"/>Leute kennen die komplizierten Figuren und die Worte:</p>
+            <p>
+               <lb xml:id="p007_tr_1_tl_28"/>"Fass Dein Mädchen bei der Hand, 
+               <lb xml:id="p007_tr_1_tl_29"/>schwing Dein Liebchen von Hand zu Hand, 
+               <lb xml:id="p007_tr_1_tl_30"/>öffne den Weg für die Meereswelle, 
+               <lb xml:id="p007_tr_1_tl_31"/>komm zurück und schliess den Kreis ...</p>
+            <pb xml:id="p008" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0008.jpg"/>
+            <milestone unit="textregion" xml:id="p008_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p008_l"/>[gespiegelte Seite 6]</p>
+            <pb xml:id="p009" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0009.jpg"/>
+            <milestone unit="textregion" xml:id="p009_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p009_tr_1_tl_1"/>– 7 –</p>
+            <p>
+               <lb xml:id="p009_tr_1_tl_2"/>– Und was die Grubenarbeiter und die Söhne der alten Farmer vergessen 
+               <lb xml:id="p009_tr_1_tl_3"/>haben sollten, – die Melodien, "Harfengesänge" und Volkstänze der Appala 
+               <lb xml:id="p009_tr_1_tl_4" break="no"/>chischen Berge, – das lehrt sie Teffi, der Meistertänzer und Meistersän 
+               <lb xml:id="p009_tr_1_tl_5" break="no"/>ger: "Nimm Dein Mädchen bei der Hand..."</p>
+            <p>
+               <lb xml:id="p009_tr_1_tl_6"/>Um halb elf Uhr packt John Henry Jones seine Geige ein, und die Gäste 
+               <lb xml:id="p009_tr_1_tl_7"/>verabschieden sich. Einige von ihnen müssen drei oder vier Meilen durch 
+               <lb xml:id="p009_tr_1_tl_8"/>den Wald nach Hause gehen, – sie sind es gewöhnt, ihr Weg zu den Holzla 
+               <lb xml:id="p009_tr_1_tl_9" break="no"/>gern oder zu den Kohlengruben ist ebenso weit. – Myles nimmt ein Mädchen 
+               <lb xml:id="p009_tr_1_tl_10"/>beiseite, "Höre, Anny" sagt er, "kannst Du den kleinen Bob Marlow nach Hause 
+               <lb xml:id="p009_tr_1_tl_11"/>bringen? – Jch glaube, er hat Whisky getrunken. Du weisst, wie es bei ihm 
+               <lb xml:id="p009_tr_1_tl_12"/>zuhause zugeht..." Anny nimmt Bob bei der Hand. Er ist höchstens zwölf 
+               <lb xml:id="p009_tr_1_tl_13"/>Jahre alt, ein mageres Bürschchen mit Sommersprossen im gelblich-blassen 
+               <lb xml:id="p009_tr_1_tl_14"/>Gesicht. Er hat den ganzen Abend der Musik gelauscht, und dabei Zigaretten 
+               <lb xml:id="p009_tr_1_tl_15"/>geraucht wie ein Alter...</p>
+            <p>
+               <lb xml:id="p009_tr_1_tl_16"/>Nachdem alle gegangen sind, sitzen wir noch eine Weile beim Feuer<del rend="overstrike">, sitzen</del>
+               <lb xml:id="p009_tr_1_tl_17"/>"Friedliche Zeiten", sagt Teffi, und streckt die Füsse von sich. – "keine 
+               <lb xml:id="p009_tr_1_tl_18"/>Vigilanti mit Revolvern in der Tasche, keine Streikbrecher, kein betrunke 
+               <lb xml:id="p009_tr_1_tl_19" break="no"/>nen[Hyphen ergänzt] Legionäre. Und wenn sie es doch versuchen sollten, wie in den ersten 
+               <lb xml:id="p009_tr_1_tl_20"/>Jahren, sich in den Büschen zu verstecken oder das Haus anzuzünden, – dann 
+               <lb xml:id="p009_tr_1_tl_21"/>sollen sie es eben versuchen. Die Leute in Monteagle sind unsere erste 
+               <lb xml:id="p009_tr_1_tl_22"/>Verteidigungsfront. Als wir letztes Jahr den Streik der Holzfäller orga 
+               <lb xml:id="p009_tr_1_tl_23" break="no"/>nisierten, hatten wir Tag und Nacht Wachen um das Haus. Freiwillige..." 
+               <lb xml:id="p009_tr_1_tl_24"/>Es war kein gewöhnlicher Streik, es ging um mehr als bessere Löhne, oder 
+               <lb xml:id="p009_tr_1_tl_25"/>das Recht, Gewerkschaften zu organisieren: es ging um den Wald, um das 
+               <lb xml:id="p009_tr_1_tl_26"/>Land. Seit Jahrzehnten haben die Holz-Gesellschaften den Holzbestand der 
+               <lb xml:id="p009_tr_1_tl_27"/>Cumberland-Mountains ruiniert, haben Vermögen verdient, und sind wegge 
+               <lb xml:id="p009_tr_1_tl_28" break="no"/>zogen, wenn alles kahl geschlagen war. Die Holzfäller blieben zurück, – in 
+               <lb xml:id="p009_tr_1_tl_29"/>den elenden Hütten der "Lumber camps", ohne Arbeit, ohne Verdienst. Der 
+               <lb xml:id="p009_tr_1_tl_30"/>Wald wächst nach, langsam genug, – und als die Holzhändler fortfuhren,
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p010" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0010.jpg"/>
+            <milestone unit="textregion" xml:id="p010_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p010_tr_1_tl_1"/>– 8 – 
+               <lb xml:id="p010_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p010_tr_1_tl_2"/>den jungen Bestand zu rasieren, setzte der Streik ein. Sie schickten 
+               <lb xml:id="p010_tr_1_tl_3"/>Arbeiter von auswärts, aber die "Hochländer" liessen sie nicht herein, 
+               <lb xml:id="p010_tr_1_tl_4"/>und verteidigten den Wald, – und ihr Anrecht auf Arbeit, – mit ihren Geweh 
+               <lb xml:id="p010_tr_1_tl_5" break="no"/>ren.</p>
+            <p>
+               <lb xml:id="p010_tr_1_tl_6"/>Es gibt viele Geschichten dieser Art. Es gibt die Geschichte der ausge 
+               <lb xml:id="p010_tr_1_tl_7" break="no"/>beuteten Kohlengruben, und die heroische Geschichte, wie die Organisation 
+               <lb xml:id="p010_tr_1_tl_8"/>der Bergarbeiter in dieser Gegend durchgeführt wurde. Heute gehören sie 
+               <lb xml:id="p010_tr_1_tl_9"/>alle der Gewerkschaft der Vereinigten Bergarbeiter (United Mine Workers) 
+               <lb xml:id="p010_tr_1_tl_10"/>an, der stärksten Jndustrie-Gewerkschaft Amerikas. Sie arbeiten grössten 
+               <lb xml:id="p010_tr_1_tl_11" break="no"/>teils unter Kontrakten. Der Leiter des lokalen Distrikts ist ein Halb-Jn 
+               <lb xml:id="p010_tr_1_tl_12" break="no"/>dianer. Die Neger sind Mitglieder der Gewerkschaft, vollberechtigt mit 
+               <lb xml:id="p010_tr_1_tl_13"/>den Weissen. Und wer die traditionellen Vorurteile des amerikanischen Sü 
+               <lb xml:id="p010_tr_1_tl_14" break="no"/>dens kennt, wer die Negerfrage in ihrem ganzen tragischen Umfang kennt, 
+               <lb xml:id="p010_tr_1_tl_15"/>der weiss, was diese Errungenschaft der Arbeiter-Bewegung bedeutet. Man 
+               <lb xml:id="p010_tr_1_tl_16"/>kann den Neger, der für diedrigen[sic] Lohn arbeitet, nicht mehr gegen seinen 
+               <lb xml:id="p010_tr_1_tl_17"/>weissen Genossen ausspielen. Aber Myles erklärt uns, dass das Land noch 
+               <lb xml:id="p010_tr_1_tl_18"/>andere Reserven an billiger Arbeitskraft hat. <del rend="overstrike">und immer mehr [?]</del>
+               <lb xml:id="p010_tr_1_tl_19"/>Die Söhne der armen Gebirgsbauern hier oben haben ihr ganzes Leben lang 
+               <lb xml:id="p010_tr_1_tl_20"/>nur Hunger und Kälte und Elend gekannt. Das Durschnittseinkommen einer 
+               <lb xml:id="p010_tr_1_tl_21"/>Farmer-Familie dieser Gegend beträgt fünfzig Dollar im Jahr. Bob Marlow 
+               <lb xml:id="p010_tr_1_tl_22"/>und seine fünf Geschwister können im Winter nicht in die Schule gehen, 
+               <lb xml:id="p010_tr_1_tl_23"/>weil sie keine Kleider haben. Wenn man Bobs achtzehnjährigem Bruder an 
+               <lb xml:id="p010_tr_1_tl_24" break="no"/>bietet, für einen Hungerlohn in einer Textilfabrik in Chattanooga zu ar 
+               <lb xml:id="p010_tr_1_tl_25" break="no"/>beiten, wird er gehen. "Aber wenn Bob achtzehn Jahre alt sein wird, dann 
+               <lb xml:id="p010_tr_1_tl_26"/>wird er nicht gehen. Er wird wissen, um was es sich handelt. Bis dahin 
+               <lb xml:id="p010_tr_1_tl_27"/>wird je[d]er Lumberjack und Farmersohn hier oben Bescheid wissen und einer 
+               <lb xml:id="p010_tr_1_tl_28"/>Organisation angehören. Man wird den Arbeiter nicht mehr durch den Arbeit 
+               <lb xml:id="p010_tr_1_tl_29" break="no"/>ter bekämpfen und niederhalten können." – Wenn man Myles so sprechen hört 
+               <lb xml:id="p010_tr_1_tl_30"/>könnte man ihn für einen Jdealisten halten. Aber er ist realistisch wie
+               <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            </p>
+            <pb xml:id="p011" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0011.jpg"/>
+            <milestone unit="textregion" xml:id="p011_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p011_tr_1_tl_1"/>– 9 – 
+               <lb xml:id="p011_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p011_tr_1_tl_2"/>Teffi, der Volkstänze liebt, wie Tick, der Halb-Jndianer, der seit seinem 
+               <lb xml:id="p011_tr_1_tl_3"/>elften Jahr in einer Kohlengrube gearbeitet hat, wie der junge Spreight, 
+               <lb xml:id="p011_tr_1_tl_4"/>der genau weiss, warum er in Memphis sein Leben aufs Spiel setzt,–wie 
+               <lb xml:id="p011_tr_1_tl_5"/>die ganze Highlander Folk School. "Schule" nennt sich dieses Farmhaus in 
+               <lb xml:id="p011_tr_1_tl_6"/>den Tennessee-Bergen, weil Schulung und Erziehung ihr wichtigstes Ziel 
+               <lb xml:id="p011_tr_1_tl_7"/>ist. Um Armut zu bekämpfen, muss man die Unwissenheit der Armen bekämpfen. 
+               <lb xml:id="p011_tr_1_tl_8"/>Das nächste Ziel heisst: Organisation des Proletariats, – und in dieser 
+               <lb xml:id="p011_tr_1_tl_9"/>Region gibt es keine Grenze zwischen ländlichem und städtischem Prole 
+               <lb xml:id="p011_tr_1_tl_10" break="no"/>tariat. Myles, der Lehrer, ist gleichzeitig ein Gewerkschafts-Funktionär. 
+               <lb xml:id="p011_tr_1_tl_11"/>Während wir mit ihm in einem klappernden Chevrolet-Wagen über die 
+               <lb xml:id="p011_tr_1_tl_12"/>holprigen Waldwege fahren, zu den Gruben, den Holzlagern, den Arbeiter-Sied 
+               <lb xml:id="p011_tr_1_tl_13" break="no"/>lungen, können wir feststellen, dass er der populärste Mann der ganzen 
+               <lb xml:id="p011_tr_1_tl_14"/>Umgebung ist. Zwischen den Grubenarbeitern und den "WPA"-Arbeitern, – 
+               <lb xml:id="p011_tr_1_tl_15"/>herrscht Unstimmigkeit wegen einiger Fragen lokaler Politik. Die "WPA"- 
+               <lb xml:id="p011_tr_1_tl_16"/>Leute sind vom Staat angestellte Arbeitslose. Jhre äusserst niedrigen 
+               <lb xml:id="p011_tr_1_tl_17"/>Unterstützungen halten die Löhne der anderen Arbeiter niedrig. Es ist 
+               <lb xml:id="p011_tr_1_tl_18"/>wichtig, dass sie zusammenkommen und eine geeinte Front bilden. Myles 
+               <lb xml:id="p011_tr_1_tl_19"/>spricht mit beiden Parteien. Als wir abends zur Schule zurückfahren, ha 
+               <lb xml:id="p011_tr_1_tl_20" break="no"/>ben wir zwei Bergarbeiter und einen "WPA"-Mann im Wagen. Sie essen mit 
+               <lb xml:id="p011_tr_1_tl_21"/>uns – es gibt Kartoffeln, Kohl, Tomaten, und Milch, – und besprechen nachher 
+               <lb xml:id="p011_tr_1_tl_22"/>am Kaminfeuer ihren "Fall". Als Myles sie ein paar Stunden später nach 
+               <lb xml:id="p011_tr_1_tl_23"/>Palmer zurückbringt, sind sie sich einig...</p>
+            <p>
+               <lb xml:id="p011_tr_1_tl_24"/>"Wenn wir hören, wie es unten in den Städten, auf den Plantagen, in den 
+               <lb xml:id="p011_tr_1_tl_25"/>Fabrikdörfern zugeht, denken wir, wir sollten mitten drin sein und die 
+               <lb xml:id="p011_tr_1_tl_26"/>gleiche Arbeit tun und organisieren wie alle unsere Freunde" sagt uns 
+               <lb xml:id="p011_tr_1_tl_27"/>Teffi eines Abends am Feuer, "– aber wenn ich die Leute sehe, die hier 
+               <lb xml:id="p011_tr_1_tl_28"/>in die Schule kommen, um zu lernen, oder um uns um Rat zu fragen, – oder 
+               <lb xml:id="p011_tr_1_tl_29"/>einfach um zu tanzen und die Fidelmusik zu hören und einen fröhlichen\\fml</p>
+            <pb xml:id="p012" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0711_0012.jpg"/>
+            <milestone unit="textregion" xml:id="p012_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p012_tr_1_tl_1"/>– 10 – 
+               <lb xml:id="p012_tr_1_tl_2"/></p>
+            <!--FML: this needs attention (was tagged as "fml" in Transkribus)-->
+            <p>
+               <lb xml:id="p012_tr_1_tl_2"/>Abend zu haben, – oder wenn wir wissen, was die Schule für diese Leute 
+               <lb xml:id="p012_tr_1_tl_3"/>bedeutet, – dann bleiben wir und nehmen an, dass es sich lohnt..."</p>
+         </div>
+      </body>
+   </text>
+</TEI>
