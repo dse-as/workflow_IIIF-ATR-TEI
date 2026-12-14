@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="smallform_0714" type="dseas-smallform" xml:base="https://annemarie-schwarzenbach.ch/smallform_0714#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>smallform_0714</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <bibl corresp="smallform_0714">
+               <persName key="person_0082" type="author">Schwarzenbach, Annemarie (1908-1942)</persName>
+               <bibl>
+                  <title level="j"/>
+                  <date/>
+                  <biblScope/>
+               </bibl>
+            </bibl>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="smallform_0714_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="smallform">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0714_0001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_1_tl_1"/><hi rendition="#u">Nov. 11</hi><hi rendition="#sup">th</hi>
+               <lb xml:id="p001_tr_1_tl_2"/>Chattanooga – Birmingham.</p>
+            <p>
+               <lb xml:id="p001_tr_1_tl_3"/>Einige Meilen hinter Chattanooga "Umweg", der uns in den 
+               <lb xml:id="p001_tr_1_tl_4"/>Hügelzug rechts von der grossem Strasse führt. Lehm, aufgeweicht 
+               <lb xml:id="p001_tr_1_tl_5"/>durch strömenden Regen. Wahl zwischen tiefen Graben u. 
+               <lb xml:id="p001_tr_1_tl_6"/>steilem Hang. Nach etwa 15 Meilen ist es so weit, dass der 
+               <lb xml:id="p001_tr_1_tl_7"/>Wagen sich sanft im Kreis dreht.</p>
+            <p>
+               <lb xml:id="p001_tr_1_tl_8"/>Auf der Landstrasse ein neues Hindernis: Lastwagen am Lehm 
+               <lb xml:id="p001_tr_1_tl_9"/>festgefahren. Ein Chauffeur, der mit "eiserner Faust" steuert, 
+               <lb xml:id="p001_tr_1_tl_10"/>fährt mit uns bis Gadsden. Gadsden einer jener trostlosen 
+               <lb xml:id="p001_tr_1_tl_11"/>Fabrikstädte, deren Häuserbaracken, auf Pfählen über dem 
+               <lb xml:id="p001_tr_1_tl_12"/>feuchten Boden aufgericht, im[m]er von Rauch u. Nebel um 
+               <lb xml:id="p001_tr_1_tl_13" break="no"/>lagert scheinen. Die Strumpffabrik ein düsterer, alter Bau – 
+               <lb xml:id="p001_tr_1_tl_14"/>umgeben von Stacheldraht. Die grösste Industrie in 
+               <lb xml:id="p001_tr_1_tl_15"/>Gadsden ist Goodyear Autoreifen.</p>
+            <p>
+               <lb xml:id="p001_tr_1_tl_16"/>In Birmingham: Hotel Hilton. Gross, kahl, unglaublich schmutzig. 
+               <lb xml:id="p001_tr_1_tl_17"/>In der Halle im[m]er Gruppen von Kaugum[m]i spuckenden, verdächtig 
+               <lb xml:id="p001_tr_1_tl_18"/>aussehenden Män[n]ern.</p>
+            <p>
+               <lb xml:id="p001_tr_1_tl_19"/>Wir sehen am nächsten Morgen Mrs. Clara Martin – eine dicke, 
+               <lb xml:id="p001_tr_1_tl_20"/>junge, rosige Frau mit Brille, gescheiten, hellen Augen, angenehmen, 
+               <lb xml:id="p001_tr_1_tl_21"/>Händen. Verschwendet enorme Energie wen[n] zu spricht. Ist 
+               <lb xml:id="p001_tr_1_tl_22"/>CJO-Organisatorin (TWOC), besonders interessiert für 
+               <lb xml:id="p001_tr_1_tl_23"/>Frauen u. Kinder. Sagt, Zustände sind haarsträubend, 
+               <lb xml:id="p001_tr_1_tl_24"/>können gar nicht "übertrieben" werden ...</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0714_0002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p>
+               <lb xml:id="p002_tr_1_tl_1"/>Vorher arbeitete sie für staatl. Unterstützung – WPA – "aber ich 
+               <lb xml:id="p002_tr_1_tl_2"/>bin auch für die Arbeiterschaft interessiert, weil sie die 
+               <lb xml:id="p002_l"/>Majorität des Volks sind" [space horizontal] Smithfield. Neger-Projekt der R.A.</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_5"/>"Wen[n] man die Neger unten im Graben hält, müssen einige 
+               <lb xml:id="p002_tr_1_tl_6"/>weisse Leute auch unten mit ihnen bleiben"</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_7"/>"Solange man die Neger zwingt, unten im Schmutz zu 
+               <lb xml:id="p002_tr_1_tl_8"/>liegen, werden einige Weisse mit ihnen dort unten bleiben"</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_10"/>Sie rät uns, nach <hi rendition="#u">Siluria</hi> zu fahren. [add above: 25 M. von Birmingham.] Ein Fabrikdorf zwischen 
+               <lb xml:id="p002_tr_1_tl_11"/>Birmingham u. Montgomery. Äusserlich gut wirkende 
+               <lb xml:id="p002_tr_1_tl_12"/>Company-Häuser, aber kein fliessendes Wasser, u. die Toiletten 
+               <lb xml:id="p002_tr_1_tl_13"/>ausserhalb des Hauses. Eindruck finster, die Leute leben 
+               <lb xml:id="p002_tr_1_tl_14"/>wie im Gefangenen-Lager. Die Fabrik läuft 3 Tage wöchentlich.</p>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_15"/><hi rendition="#u">12. Nov. abends Montgomery</hi> Alabama</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_16"/>Bezaubernder Eindruck: Die breite Strasse, gesäumt von alten 
+               <lb xml:id="p002_tr_1_tl_17"/>Häusern mit weissen Säulenfronten, führt zum blendend 
+               <lb xml:id="p002_tr_1_tl_18"/>weissen, schön erleuchteten Kapital. Montgomery war z. Z. des 
+               <lb xml:id="p002_tr_1_tl_19"/>Bürgerkriegs Hauptstadt der Konforderation der Südstaaten. 
+               <lb xml:id="p002_tr_1_tl_20"/>Baa u. ich wohnen fein, trinken ziemlich viele Cocktails im 
+               <lb xml:id="p002_tr_1_tl_21"/>"Troindraum[unklare Lesart]" – der hübschen Bar des Jefferson Davis.</p>
+            <p>
+               <lb xml:id="p002_tr_1_tl_22"/><hi rendition="#u">13. Nov. Fahrt nach Columbus Georgia</hi> – Wir brauchen 6 Stunden 
+               <lb xml:id="p002_tr_1_tl_23"/>oder mehr für 120 Meilen – nicht wegen der schlechten Strasse, 
+               <lb xml:id="p002_tr_1_tl_24"/>sondern weil wir "das Land photographieren" – nachdem 
+               <lb xml:id="p002_tr_1_tl_25"/>wir schon den Negermarkt in Montg. geknipst haben – u. 
+               <lb xml:id="p002_tr_1_tl_26"/>Zuckerrohr u. sehr buntes Obst. Maultiere, Baumwolle, Baumwolle – </p>
+            <pb xml:id="p003" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/smallform_0714_0003.jpg"/>
+            <milestone unit="textregion" xml:id="p003_tr_1"/>
+            <p>
+               <lb xml:id="p003_tr_1_tl_1"/>Wir sind jetzt tief im Black Belt u. am erstaunlichsten 
+               <lb xml:id="p003_tr_1_tl_2"/>ist <del rend="overstrike">Tusceer</del> <hi rendition="#u">Tuskegee</hi>, die Stadt wo der Neger Booker T. 
+               <lb xml:id="p003_tr_1_tl_3"/>Washington eine Negerschule gegründet hat. Er war ein 
+               <lb xml:id="p003_tr_1_tl_4"/>liberaler Man[n], – der aber das Schicksal seiner Masse tragisch 
+               <lb xml:id="p003_tr_1_tl_5"/>empfand. Sein College bezweckt nicht Erziehung zur Emanci 
+               <lb xml:id="p003_tr_1_tl_6" break="no"/>pation – sondern zur Resignation: die Neger sollen in ihrer 
+               <lb xml:id="p003_tr_1_tl_7"/>"Klasse" bleiben, u. Handwerk erlernen! –</p>
+         </div>
+      </body>
+   </text>
+</TEI>
