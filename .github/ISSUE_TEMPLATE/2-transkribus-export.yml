@@ -17,11 +17,11 @@ body:
       label: Choose source collection
       multiple: false
       options:
-        - as-dse_wait (1386966)
+        - as-dse_wait (1905386)
         - as-dse_work (1249767)
         - as-dse_finished (1387086)
         - as-dse_only_digitization (2364810)
-        - iiif-test (1090782)
+        - iiif-test (1903832)
       default: 2
   - type: input
     id: document-id
