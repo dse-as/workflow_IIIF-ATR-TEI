@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xml:id="letter_0702"
+     type="dseas-letter">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0702</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0702_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="letter_0702_001"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0702_001.jpg"/>
+            <milestone unit="textregion" xml:id="letter_0702_001_tr_2"/>
+            <lb xml:id="letter_0702_001_tr_2_tl_1"/>(II. VII. 1930)[
+<lb xml:id="letter_0702_001_tr_2_tl_2"/>Lieber Herr Haushofer!
+<lb xml:id="letter_0702_001_tr_2_tl_3"/>ich danke Ihnen vielmals
+<lb xml:id="letter_0702_001_tr_2_tl_4"/>für Ihre Angaben die mir
+<lb xml:id="letter_0702_001_tr_2_tl_5"/>sehr helfen werden, ich habe
+<lb xml:id="letter_0702_001_tr_2_tl_6"/>jetzt[ einen Wegweiser wie die
+<lb xml:id="letter_0702_001_tr_2_tl_7"/>Sache anfassen. Leider muss
+<lb xml:id="letter_0702_001_tr_2_tl_8"/>ich mich zunächst am
+<lb xml:id="letter_0702_001_tr_2_tl_9"/>Blind[sic]arm operieren lassen,
+<lb xml:id="letter_0702_001_tr_2_tl_10"/>aber dan[ liegen 2 Ferienmonate
+<lb xml:id="letter_0702_001_tr_2_tl_11"/>vor mir.[  ich bin ein wenig
+<lb xml:id="letter_0702_001_tr_2_tl_12"/>Semestermüde, den[ im[er häuft
+<lb xml:id="letter_0702_001_tr_2_tl_13"/>sich unverarbeiteter Stoff u.
+<lb xml:id="letter_0702_001_tr_2_tl_14"/>die Aufgaben wirken erdrückend.
+<lb xml:id="letter_0702_001_tr_2_tl_15"/>Auch werden die Dinge die uns
+<lb xml:id="letter_0702_001_tr_2_tl_16"/>am breiendsten? interessieren,<pb xml:id="letter_0702_002"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0702_002.jpg"/>
+            <milestone unit="textregion" xml:id="letter_0702_002_tr_1"/>
+            <lb xml:id="letter_0702_002_tr_1_tl_1"/>selten in befriedigender Weise
+<lb xml:id="letter_0702_002_tr_1_tl_2"/>beantwortet, u. zum lesen
+<lb xml:id="letter_0702_002_tr_1_tl_3"/>fehlt die Zeit –
+<lb xml:id="letter_0702_002_tr_1_tl_4"/>Hoffentlich haben auch Sie
+<lb xml:id="letter_0702_002_tr_1_tl_5"/>eine schöne u. erholungsreiche
+<lb xml:id="letter_0702_002_tr_1_tl_6"/>Zeit vor sich!
+<lb xml:id="letter_0702_002_tr_1_tl_7"/>Wollen Sie bitte Ihrem Vater bei
+<lb xml:id="letter_0702_002_tr_1_tl_8"/>Gelegenheit sagen, wie sehr mich
+<lb xml:id="letter_0702_002_tr_1_tl_9"/>der Aufsatz "Indopazifische Dynamik"
+<lb xml:id="letter_0702_002_tr_1_tl_11"/>interessiert hat, ich fühle mich zu
+<lb xml:id="letter_0702_002_tr_1_tl_12"/>wenig kompetent um ihm selbst
+<lb xml:id="letter_0702_002_tr_1_tl_13"/>davon zu schreiben! –
+<lb xml:id="letter_0702_002_tr_1_tl_14"/>Mit herzlichem Gruss u.
+<lb xml:id="letter_0702_002_tr_1_tl_15"/><PAGE tag="underlined">vielem</PAGE> Dank Ihre
+<lb xml:id="letter_0702_002_tr_1_tl_18"/>An[emarie Schwarzenbach<pb xml:id="letter_0702_003"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0702_003.jpg"/>
+            <milestone unit="textregion" xml:id="letter_0702_003_tr_2"/>
+            <lb xml:id="letter_0702_003_tr_2_tl_6"/>Herr Dr. A. Haushofer
+<lb xml:id="letter_0702_003_tr_2_tl_7"/>Berlin S. W. 18
+<lb xml:id="letter_0702_003_tr_2_tl_8"/>Wilhelmstr. 23 [Stempeltext?]<pb xml:id="letter_0702_004"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0702_004.jpg"/>
+         </div>
+      </body>
+   </text>
+</TEI>
