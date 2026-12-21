@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0713" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0713#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0713</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0713_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0713_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_2_tl_1"/>SUVRETTA HOUSE 
+               <lb xml:id="p001_tr_2_tl_3"/>S<hi rendition="#sup">T</hi>. MORITZ 
+               <lb xml:id="p001_tr_2_tl_2"/>A BON FRUIT 
+               <lb xml:id="p001_tr_2_tl_5"/>ARBRE BON [aufnehmen?] 
+               <lb xml:id="p001_tr_2_tl_6"/>Sehr verehrter Herr Professor Haushofer! 
+               <lb xml:id="p001_tr_2_tl_7"/>Das kleine Buch über Japans 
+               <lb xml:id="p001_tr_2_tl_8"/>Reichserneuerung erreichte mich hier, 
+               <lb xml:id="p001_tr_2_tl_9"/>wo ich ein wenig arbeite und dazu 
+               <lb xml:id="p001_tr_2_tl_10"/>die herrliche Sonne geniesse – 
+               <lb xml:id="p001_tr_2_tl_11"/>Wirklich hat mir das Format 
+               <lb xml:id="p001_tr_2_tl_12"/>goschen[?] Mut gemacht, um so mehr 
+               <lb xml:id="p001_tr_2_tl_13"/>da mich das Thema – welches</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0713_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>bei uns im Seminar kurz 
+               <lb xml:id="p002_tr_1_tl_2"/>besprochen wurde – sehr 
+               <lb xml:id="p002_tr_1_tl_3"/>interessiert! 
+               <lb xml:id="p002_tr_1_tl_4"/>Von Albrecht bekam ich mehrere 
+               <lb xml:id="p002_tr_1_tl_5"/>Berichte von seiner so interessanten 
+               <lb xml:id="p002_tr_1_tl_6"/>Reise, hoffentlich k[eig. gross]om[t er gut 
+               <lb xml:id="p002_tr_1_tl_7"/>zurück! 
+               <lb xml:id="p002_tr_1_tl_8"/>Mit vielem Dank und herz 
+               <lb xml:id="p002_tr_1_tl_9" break="no"/>lichen Grüssen bleibe ich 
+               <lb xml:id="p002_tr_1_tl_10"/>Ihre ergebene 
+               <lb xml:id="p002_tr_1_tl_11"/>An[emarie Schwarzenbach</p>
+         </div>
+      </body>
+   </text>
+</TEI>

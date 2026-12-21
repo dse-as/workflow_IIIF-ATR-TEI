@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<validation-wrapper>
+   <PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+      <Metadata>
+         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=27_11_2026_17:11</Creator>
+         <Created>2026-11-27T15:49:26.176+01:00</Created>
+         <LastChange>2026-12-21T13:31:36.258+01:00</LastChange>
+         <TranskribusMetadata docId="20645819"
+                              pageId="133234244"
+                              pageNr="1"
+                              userId="631724"
+                              imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=QUXCWIWYYANAHJCUBDNHJUAT&amp;uid=631724&amp;exp=1797858000&amp;sig=91b0fc93cd843e77d967742576b685dc497e3fd353391be6d81554a1d92d94eb"
+                              imageId="114156340"/>
+      </Metadata>
+      <Page imageFilename="letter_0713_001.jpg"
+            imageWidth="2398"
+            imageHeight="1607">
+         <ReadingOrder>
+            <OrderedGroup id="ro_1797856296259" caption="Regions reading order">
+               <RegionRefIndexed index="0" regionRef="tr_2"/>
+            </OrderedGroup>
+         </ReadingOrder>
+         <TextRegion orientation="0.0" id="tr_2" custom="readingOrder {index:0;}">
+            <Coords points="289,309 289,1375 2246,1375 2246,309"/>
+            <TextLine id="tr_2_tl_1" custom="readingOrder {index:0;}">
+               <Coords points="1517,342 2016,342 2016,309 1517,309"/>
+               <Baseline points="1517,331 1543,331 1569,331 1595,331 1622,331 1648,331 1674,331 1700,331 1727,331 1753,331 1779,331 1805,331 1832,331 1858,331 1884,331 1910,331 1937,331 1963,331 1989,333 2016,331"/>
+               <TextEquiv>
+                  <Unicode>SUVRETTA HOUSE</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_3"
+                      custom="readingOrder {index:1;} textStyle {offset:1; length:1;superscript:true;}">
+               <Coords points="1645,393 1896,390 1896,357 1645,360"/>
+               <Baseline points="1645,382 1670,379 1695,379 1720,379 1745,377 1770,376 1795,376 1820,376 1845,376 1870,377 1896,379"/>
+               <TextEquiv>
+                  <Unicode>ST. MORITZ</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_2" custom="readingOrder {index:2;}">
+               <Coords points="298,365 351,363 405,377 594,371 594,341 405,347 351,333 298,335"/>
+               <Baseline points="298,355 324,353 351,353 378,358 405,367 432,363 459,361 486,361 513,360 540,359 567,359 594,361"/>
+               <TextEquiv>
+                  <Unicode>A BON FRUIT</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_5" custom="readingOrder {index:3;}">
+               <Coords points="355,437 552,440 552,400 355,397"/>
+               <Baseline points="355,424 383,422 411,422 439,424 467,424 495,424 523,424 552,427"/>
+               <TextEquiv>
+                  <Unicode>ARBRE BON [aufnehmen?]</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_6" custom="readingOrder {index:4;}">
+               <Coords points="340,608 2171,584 2171,523 340,547"/>
+               <Baseline points="340,588 431,585 523,584 614,578 706,570 797,566 889,564 980,560 1072,555 1163,555 1255,550 1347,549 1438,547 1530,549 1621,552 1713,553 1804,552 1896,552 1987,552 2079,555 2171,564"/>
+               <TextEquiv>
+                  <Unicode>Sehr verehrter Herr Professor Haushofer!</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_7" custom="readingOrder {index:5;}">
+               <Coords points="764,715 2246,730 2246,669 1801,637 764,654"/>
+               <Baseline points="764,695 838,690 912,685 986,687 1060,684 1134,680 1208,675 1282,675 1356,679 1430,681 1505,683 1579,682 1653,681 1727,678 1801,678 1875,683 1949,687 2023,692 2097,697 2171,702 2246,710"/>
+               <TextEquiv>
+                  <Unicode>Das kleine Buch über Japans</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_8" custom="readingOrder {index:6;}">
+               <Coords points="346,811 2234,835 2234,774 1856,744 346,750"/>
+               <Baseline points="346,791 440,794 534,795 629,797 723,797 818,799 912,797 1006,798 1101,797 1195,788 1290,788 1384,788 1478,788 1573,787 1667,782 1762,784 1856,785 1950,790 2045,797 2139,806 2234,815"/>
+               <TextEquiv>
+                  <Unicode>Reichserneuerung erreichte mich hier,</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_9" custom="readingOrder {index:7;}">
+               <Coords points="346,931 2213,954 2213,893 1932,862 346,870"/>
+               <Baseline points="346,911 439,908 532,905 626,908 719,909 812,911 906,910 999,911 1092,914 1186,906 1279,905 1372,899 1466,899 1559,899 1652,896 1746,899 1839,900 1932,903 2026,912 2119,920 2213,934"/>
+               <TextEquiv>
+                  <Unicode>wo ich ein wenig arbeite und dazu</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_10" custom="readingOrder {index:8;}">
+               <Coords points="349,1035 1902,1032 1902,971 349,974"/>
+               <Baseline points="349,1015 426,1015 504,1015 581,1012 659,1015 737,1018 814,1018 892,1015 970,1015 1047,1012 1125,1012 1203,1012 1280,1012 1358,1009 1436,1009 1513,1011 1591,1009 1669,1010 1746,1011 1824,1014 1902,1012"/>
+               <TextEquiv>
+                  <Unicode>die herrliche Sonne geniesse –</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_11" custom="readingOrder {index:9;}">
+               <Coords points="349,1143 2072,1143 2072,1082 349,1082"/>
+               <Baseline points="349,1123 435,1129 521,1126 607,1126 693,1129 779,1129 865,1126 952,1126 1038,1124 1124,1120 1210,1120 1296,1120 1382,1126 1468,1126 1555,1123 1641,1126 1727,1124 1813,1123 1899,1123 1985,1126 2072,1123"/>
+               <TextEquiv>
+                  <Unicode>Wirklich hat mir das Format</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_12" custom="readingOrder {index:10;}">
+               <Coords points="367,1250 2198,1277 2198,1216 1923,1192 367,1189"/>
+               <Baseline points="367,1230 458,1239 550,1239 641,1239 733,1238 824,1236 916,1233 1007,1226 1099,1226 1190,1224 1282,1225 1374,1228 1465,1233 1557,1232 1648,1236 1740,1234 1831,1233 1923,1233 2014,1238 2106,1247 2198,1257"/>
+               <TextEquiv>
+                  <Unicode>goschen[?] Mut gemacht, um so mehr</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_2_tl_13" custom="readingOrder {index:11;}">
+               <Coords points="364,1367 2060,1374 2060,1313 1975,1309 364,1306"/>
+               <Baseline points="364,1347 448,1350 533,1352 618,1353 703,1355 788,1353 872,1353 957,1353 1042,1353 1127,1347 1212,1347 1296,1348 1381,1347 1466,1350 1551,1349 1636,1348 1720,1350 1805,1350 1890,1347 1975,1350 2060,1354"/>
+               <TextEquiv>
+                  <Unicode>da mich das Thema – welches</Unicode>
+               </TextEquiv>
+            </TextLine>
+         </TextRegion>
+      </Page>
+   </PcGts>
+   <PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2013-07-15/pagecontent.xsd">
+      <Metadata>
+         <Creator>prov=READ-COOP:name=TrHtr:version=2.53.0:model_id=579509:date=27_11_2026_17:11</Creator>
+         <Created>2026-11-27T15:49:26.368+01:00</Created>
+         <LastChange>2026-12-21T13:34:31.649+01:00</LastChange>
+         <TranskribusMetadata docId="20645819"
+                              pageId="133234246"
+                              pageNr="2"
+                              userId="631724"
+                              imgUrl="https://files.transkribus.eu/Get?fileType=view&amp;id=VFRFDNLFJGHSHUJZKZPGZOON&amp;uid=631724&amp;exp=1797858000&amp;sig=dd3bf3d2bff7467caf6ecde8ecd6d7d89ae6e45669610ab21f6e2816b4765ace"
+                              imageId="114156261"/>
+      </Metadata>
+      <Page imageFilename="letter_0713_002.jpg"
+            imageWidth="2391"
+            imageHeight="1607">
+         <ReadingOrder>
+            <OrderedGroup id="ro_1797856471650" caption="Regions reading order">
+               <RegionRefIndexed index="0" regionRef="tr_1"/>
+            </OrderedGroup>
+         </ReadingOrder>
+         <TextRegion orientation="0.0" id="tr_1" custom="readingOrder {index:0;}">
+            <Coords points="319,172 319,1500 2270,1500 2270,172"/>
+            <TextLine id="tr_1_tl_1" custom="readingOrder {index:0;}">
+               <Coords points="352,305 1842,257 1842,172 352,220"/>
+               <Baseline points="352,277 426,273 501,271 575,269 650,266 724,259 799,257 873,256 948,250 1022,245 1097,240 1171,235 1246,230 1320,230 1395,232 1469,232 1544,232 1618,235 1693,232 1767,235 1842,229"/>
+               <TextEquiv>
+                  <Unicode>bei uns im Seminar kurz</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_2" custom="readingOrder {index:1;}">
+               <Coords points="337,425 1854,422 1854,337 337,340"/>
+               <Baseline points="337,397 412,394 488,391 564,394 640,394 716,391 792,390 867,388 943,386 1019,382 1095,379 1171,379 1247,376 1323,379 1398,379 1474,374 1550,382 1626,382 1702,382 1778,386 1854,394"/>
+               <TextEquiv>
+                  <Unicode>besprochen wurde – sehr</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_3" custom="readingOrder {index:2;}">
+               <Coords points="325,554 1012,557 1012,478 325,475"/>
+               <Baseline points="325,528 359,526 393,523 428,523 462,525 496,525 531,523 565,522 599,522 634,522 668,522 702,523 737,525 771,525 805,525 840,526 874,528 908,528 943,530 977,531 1012,531"/>
+               <TextEquiv>
+                  <Unicode>interessiert!</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_4" custom="readingOrder {index:3;}">
+               <Coords points="319,662 2186,695 2186,616 1999,587 319,583"/>
+               <Baseline points="319,636 412,636 505,633 599,633 692,636 785,636 879,636 972,639 1065,639 1159,640 1252,639 1345,636 1439,636 1532,636 1625,636 1719,636 1812,636 1905,636 1999,640 2092,648 2186,669"/>
+               <TextEquiv>
+                  <Unicode>Von Albrecht bekam ich mehrere</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_5" custom="readingOrder {index:4;}">
+               <Coords points="328,791 1965,784 2255,833 2255,751 1965,702 328,709"/>
+               <Baseline points="328,764 424,758 520,756 617,758 713,756 809,753 906,755 1002,752 1098,755 1195,755 1291,755 1387,755 1484,755 1580,755 1676,755 1773,755 1869,755 1965,757 2062,765 2158,781 2255,806"/>
+               <TextEquiv>
+                  <Unicode>Berichte von seiner so interessanten</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_6" custom="readingOrder {index:5;}">
+               <Coords points="346,899 2180,926 2180,845 1996,829 346,818"/>
+               <Baseline points="346,872 437,872 529,875 621,869 712,867 804,869 896,868 987,866 1079,864 1171,869 1263,870 1354,872 1446,872 1538,875 1629,875 1721,878 1813,873 1904,878 1996,883 2088,895 2180,899"/>
+               <TextEquiv>
+                  <Unicode>Reise, hoffentlich k[eig. gross]om[t er gut</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_7" custom="readingOrder {index:6;}">
+               <Coords points="352,1010 770,1031 770,946 352,925"/>
+               <Baseline points="352,982 378,985 404,988 430,990 456,992 482,994 508,994 534,994 561,994 587,994 613,994 639,995 665,997 691,997 717,998 743,1001 770,1003"/>
+               <TextEquiv>
+                  <Unicode>zurück!</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_8" custom="readingOrder {index:7;}">
+               <Coords points="421,1165 2093,1188 2093,1106 421,1083"/>
+               <Baseline points="421,1138 504,1129 588,1129 671,1126 755,1126 839,1126 922,1127 1006,1126 1089,1126 1173,1129 1257,1132 1340,1134 1424,1135 1507,1139 1591,1141 1675,1144 1758,1149 1842,1155 1925,1158 2009,1161 2093,1161"/>
+               <TextEquiv>
+                  <Unicode>Mit vielem Dank und herz¬</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_9" custom="readingOrder {index:8;}">
+               <Coords points="445,1268 1995,1298 1995,1219 445,1189"/>
+               <Baseline points="445,1242 522,1239 600,1242 677,1239 755,1239 832,1240 910,1239 987,1242 1065,1242 1142,1244 1220,1248 1297,1248 1375,1253 1452,1254 1530,1256 1607,1257 1685,1259 1762,1261 1840,1266 1917,1272 1995,1272"/>
+               <TextEquiv>
+                  <Unicode>lichen Grüssen bleibe ich</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_10" custom="readingOrder {index:9;}">
+               <Coords points="483,1386 1212,1386 1212,1305 483,1305"/>
+               <Baseline points="483,1359 519,1357 555,1356 592,1356 628,1357 665,1359 701,1359 738,1357 774,1356 811,1355 847,1353 883,1353 920,1351 956,1350 993,1351 1029,1352 1066,1350 1102,1352 1139,1355 1175,1357 1212,1359"/>
+               <TextEquiv>
+                  <Unicode>Ihre ergebene</Unicode>
+               </TextEquiv>
+            </TextLine>
+            <TextLine id="tr_1_tl_11" custom="readingOrder {index:10;}">
+               <Coords points="1042,1497 2270,1485 2270,1400 1042,1412"/>
+               <Baseline points="1042,1469 1103,1469 1164,1472 1226,1470 1287,1469 1349,1466 1410,1468 1471,1468 1533,1464 1594,1458 1656,1452 1717,1448 1778,1448 1840,1446 1901,1446 1963,1445 2024,1445 2085,1448 2147,1449 2208,1453 2270,1457"/>
+               <TextEquiv>
+                  <Unicode>An[emarie Schwarzenbach</Unicode>
+               </TextEquiv>
+            </TextLine>
+         </TextRegion>
+      </Page>
+   </PcGts>
+</validation-wrapper>
