@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0305" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0305#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0305</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0305_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0305_001.tif"/>
+            <milestone unit="textregion" xml:id="p001_r_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tl_r_1_1"/>Sils-Baselgia, 4. Februar 
+               <lb xml:id="p001_tl_r_1_2"/>Lieber Boni, in Deinem schönen Haus antwortet ja keiner, 
+               <lb xml:id="p001_tl_r_1_3"/>nun muss ich annehmen, Du seist verreist, und ich hätte doch 
+               <lb xml:id="p001_tl_r_1_4"/>gern mit Dir gesprochen. Wenn es hier oben gutes Wetter 
+               <lb xml:id="p001_tl_r_1_5"/>gäbe – die Sage geht von einstiger Engadinersonne, das muss 
+               <lb xml:id="p001_tl_r_1_6"/>sehr lange her sein, – würdest Du ja wohl auch einmal ins 
+               <lb xml:id="p001_tl_r_1_7"/>Palace zu Freund Badrutt fahren, besonders weil es auf der 
+               <lb xml:id="p001_tl_r_1_8"/>neuen Gandriastrasse doch nur ein Sprung über die Grenze 
+               <lb xml:id="p001_tl_r_1_9"/>ist. Aber Du kommst wohl einfach nicht, und ich habe das 
+               <lb xml:id="p001_tl_r_1_10"/>Nachsehen. Margot war auch nur vier Tage da, im Uebrigen 
+               <lb xml:id="p001_tl_r_1_11"/>wohne ich allein, – ich gehe nämlich allen Menschen auf die 
+               <lb xml:id="p001_tl_r_1_12"/>Nerven, und wie nervös <hi rendition="#u">ich</hi>[ also sein muss, kannst Du Dir 
+               <lb xml:id="p001_tl_r_1_13"/>ausmalen. 
+               <lb xml:id="p001_tl_r_1_14"/>Dein Buch ist also fertig, – in welcher Sprache muss ich es 
+               <lb xml:id="p001_tl_r_1_15"/>lesen? Soll man es wirklich nicht auf deutsch lesen dürfen? 
+               <lb xml:id="p001_tl_r_1_16"/>Ja, das ist eine ernsthafte Frage: hast Du das Manuskript 
+               <lb xml:id="p001_tl_r_1_17"/>überhaupt dem Querido-Verlag zu lesen gegeben? Oder magst 
+               <lb xml:id="p001_tl_r_1_18"/>Du das gar nicht? Diese würden, wahrscheinlich, gern nicht nur 
+               <lb xml:id="p001_tl_r_1_19"/>eine holländische, sondern gleichzeitig eben doch eine 
+               <lb xml:id="p001_tl_r_1_20"/>deutsche Ausgabe machen. Versteht sich. Jch hörte kürz 
+               <lb xml:id="p001_tl_r_1_21" break="no"/>lich davon, weil nämlich sowohl Herr Querido wie auch Frau 
+               <lb xml:id="p001_tl_r_1_22"/>Alice von Nahuys sich in Samaden befinden. Und ich wollte 
+               <lb xml:id="p001_tl_r_1_23"/>es Dir jedenfalls mitteilen. 
+               <lb xml:id="p001_tl_r_1_24"/>Mein Manuskript – ich nenne es in bescheidenem Abstand von 
+               <lb xml:id="p001_tl_r_1_25"/>dem Deinen – ist auch fertig geworden. Wenn Du mit Querido 
+               <lb xml:id="p001_tl_r_1_26"/>in Verbindung trittst, wegen einer holländischen, oder 
+               <lb xml:id="p001_tl_r_1_27"/>einer deutschen Ausgabe, oder wegen beiden, lass es mich 
+               <lb xml:id="p001_tl_r_1_28"/>bitte wissen. Es wäre für mich ein Ansporn, mich dort zu 
+               <lb xml:id="p001_tl_r_1_29"/>bemühen, und wenn Querido Deinen Weltnamen erhielte, könnte 
+               <lb xml:id="p001_tl_r_1_30"/>er weiss Gott auch einen Anfänger mit in Kauf nehmen. Jch 
+               <lb xml:id="p001_tl_r_1_31"/>würde das sehr komisch finden, weil wir doch seit je in 
+               <lb xml:id="p001_tl_r_1_32"/>einem Schüler-Lehrer-Verhältnis stehen. 
+               <lb xml:id="p001_tl_r_1_33"/>Schreibe jedenfalls einmal. Queridos wohnen im Hotel 
+               <lb xml:id="p001_tl_r_1_34"/>Bernina, ich glaube aber, sie sind nur noch bis Freitag da. 
+               <lb xml:id="p001_tl_r_1_35"/>Jch sehe sie morgen, und höre vielleicht noch irgendetwas 
+               <lb xml:id="p001_tl_r_1_36"/>– obwohl sie in Geschäftsfragen gebührend zurückhaltend 
+               <lb xml:id="p001_tl_r_1_37"/>sind! 
+               <lb xml:id="p001_tl_r_1_38"/>Wie geht es Peterchen? Marianne habe ich schon öfters 
+               <lb xml:id="p001_tl_r_1_39"/>gesehen, zuerst, als es mir noch erbärmlich ging, und dann, als 
+               <lb xml:id="p001_tl_r_1_40"/>es mir noch fast erbärmlich ging, – das war in Basel. 
+               <lb xml:id="p001_tl_r_1_41"/>Mein Hund hat sich reizend entwickelt, er ist sehr blond 
+               <lb xml:id="p001_tl_r_1_42"/>und weichhaarig. Wie geht es den Deinen? 
+               <lb xml:id="p001_tl_r_1_43"/>Adieu, – ich möchte Dich wirklich gern sehen. 
+               <lb xml:id="p001_tl_r_1_44"/>Deine 
+               <lb xml:id="p001_tl_r_1_45"/>Annemarie?</p>
+         </div>
+      </body>
+   </text>
+</TEI>
