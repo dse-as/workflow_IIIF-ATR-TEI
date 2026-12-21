@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0711" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0711#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0711</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0711_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0711_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_1_tl_2"/>HOTEL ÖSTERREICHISCHER HOF 
+               <lb xml:id="p001_tr_1_tl_3"/>BES.: FRANZ IRRESBERGER'S ERBEN 
+               <lb xml:id="p001_tr_1_tl_4"/>TEL. 27 u. 28 / TELEGRAMM-ADRESSE: AUSTRIAHOTEL 
+               <lb xml:id="p001_tr_1_tl_5"/>SALZBURG, den 
+               <lb xml:id="p001_tr_1_tl_6"/>Lieber Herr Haushofer, 
+               <lb xml:id="p001_tr_1_tl_7"/>es hat mich – schon zum zweiten Mal – 
+               <lb xml:id="p001_tr_1_tl_8"/>in das zauberhafte, aber leicht 
+               <lb xml:id="p001_tr_1_tl_9"/>verwirrende Salzburg verschlagen, 
+               <lb xml:id="p001_tr_1_tl_10"/>viel Zeit wurde hingebracht und 
+               <lb xml:id="p001_tr_1_tl_11"/>ich hätte Ihnen längst schreiben 
+               <lb xml:id="p001_tr_1_tl_12"/>sollen. Ihr Brief war mitten in 
+               <lb xml:id="p001_tr_1_tl_13"/>bewegten Tagen geschrieben, jetzt sind 
+               <lb xml:id="p001_tr_1_tl_14"/>wir schon leicht abgestumpft – u. 
+               <lb xml:id="p001_tr_1_tl_15"/>ich, aller Politik fast <hi rendition="#u">zu</hi> fern, geniesse 
+               <lb xml:id="p001_tr_1_tl_16"/>unbefangen Mozart unter Bruno 
+               <lb xml:id="p001_tr_1_tl_17"/>Walter und ähnliche beglückende 
+               <lb xml:id="p001_tr_1_tl_18"/>Dinge – 
+               <lb xml:id="p001_tr_1_tl_19"/>Sie fragen ob ich [Fritz[Korrektur?] allem u. im[er 
+               <lb xml:id="p001_tr_1_tl_20"/>noch nach Berlin kom[en will – 
+               <lb xml:id="p001_tr_1_tl_21"/>ich bin dazu entschlossen wen[ nicht 
+               <lb xml:id="p001_tr_1_tl_22"/>Unvorhergesehenes eintritt. Sie wissen</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0711_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>von Elisabeth dass jetzt[sic?] am 
+               <lb xml:id="p002_tr_1_tl_2"/>Zürichsee Familienfest gefeiert 
+               <lb xml:id="p002_tr_1_tl_3"/>wird, ich fahre nächste Woche 
+               <lb xml:id="p002_tr_1_tl_4"/>daher auch nach Hause u. freue 
+               <lb xml:id="p002_tr_1_tl_5"/>mich <hi rendition="#u">sehr</hi> – ich bleibe wohl 4 
+               <lb xml:id="p002_tr_1_tl_6"/>Wochen, dan[ fahre ich nach Deutsch 
+               <lb xml:id="p002_tr_1_tl_7" break="no"/>land zurück. 
+               <lb xml:id="p002_tr_1_tl_8"/>Hier sehe ich "Prominente" – echte 
+               <lb xml:id="p002_tr_1_tl_9"/>u. falsche, u. lerne die Kunst der 
+               <lb xml:id="p002_tr_1_tl_10"/>Unterscheidung u. sich in[erlich in 
+               <lb xml:id="p002_tr_1_tl_11"/>Stille zu bewahren. Sehr schwer. 
+               <lb xml:id="p002_tr_1_tl_12"/>I[J?]n München werde ich versuchen, 
+               <lb xml:id="p002_tr_1_tl_13"/>Ihre verehrten Eltern zu besuchen. 
+               <lb xml:id="p002_tr_1_tl_14"/>Wie geht es Ihnen, schreiben Sie 
+               <lb xml:id="p002_tr_1_tl_15"/>einmal (nach Bocken) wie in Ihren 
+               <lb xml:id="p002_tr_1_tl_16"/>Augen die Welt aussieht. Sie sind 
+               <lb xml:id="p002_tr_1_tl_17"/>weiter als ich u. sehen mehr. 
+               <lb xml:id="p002_tr_1_tl_18"/>Mit herzlichem Gruss bleibe[?] 
+               <lb xml:id="p002_tr_1_tl_19"/>ich 
+               <lb xml:id="p002_tr_1_tl_20"/>Ihr[sic?] 
+               <lb xml:id="p002_tr_1_tl_21"/>A. S.</p>
+         </div>
+      </body>
+   </text>
+</TEI>
