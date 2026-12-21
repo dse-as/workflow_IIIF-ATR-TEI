@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0303" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0303#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0303</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0303_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0303_001.tif"/>
+            <milestone unit="textregion" xml:id="p001_r_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tl_r_2_1"/>PALACE HOTEL 
+               <lb xml:id="p001_tl_r_2_2"/>HANS BADRUTT 
+               <lb xml:id="p001_tl_r_2_3"/>ST MORITZ 
+               <lb xml:id="p001_tl_r_2_4"/>Boni: verschollen wart J?hr, verloren, 
+               <lb xml:id="p001_tl_r_2_8"/>nur Gitta wusste Unklares zu berichten, 
+               <lb xml:id="p001_tl_r_2_15"/>u. der Oberkellner behauptete, sehr 
+               <lb xml:id="p001_tl_r_2_16"/>fest, dass Jhr heute spätestens wi[der 
+               <lb xml:id="p001_tl_r_2_22" break="no"/>kom[en würdet. Jhr kom[t nicht, ? 
+               <lb xml:id="p001_tl_r_2_27"/>ich weiss es – Dein Ronco, Hunde, 
+               <lb xml:id="p001_tl_r_2_32"/>See u. gute Küche, Abendstille u. 
+               <lb xml:id="p001_tl_r_2_38"/>Kamin, haben Dich dem S[aison 
+               <lb xml:id="p001_tl_r_2_44" break="no"/>sterbenden Palace entfremdet. Jch, 
+               <lb xml:id="p001_tl_r_2_47"/>Armes, ging unter die Eremiten, Sils 
+               <lb xml:id="p001_tl_r_2_54"/>war 4 Tage eingeschneit (oder doch 
+               <lb xml:id="p001_tl_r_2_58"/>die? Garagentüre), u. was geschehen 
+               <lb xml:id="p001_tl_r_2_61"/>musste, trat ein: ich arbeite.</p>
+            <milestone unit="textregion" xml:id="p001_r"/>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0303_002.tif"/>
+            <milestone unit="textregion" xml:id="p002_r_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tl_r_1_1"/>Jch will aus dem Anfängen, von 
+               <lb xml:id="p002_tl_r_1_7"/>denen Du E[inige noch bei Dir hast, 
+               <lb xml:id="p002_tl_r_1_14"/>einen Novellenband machen. 
+               <lb xml:id="p002_tl_r_1_17"/>Jetzt? schreib? ich an einer persischen 
+               <lb xml:id="p002_tl_r_1_22"/>Geschichte, u. langsam u. fleissig. 
+               <lb xml:id="p002_tl_r_1_25"/><hi rendition="#u">Bitte</hi>, schicke mir <hi rendition="#u">gleich</hi> die Novellen 
+               <lb xml:id="p002_tl_r_1_34"/>wi?der – ich verlasse Sils am 
+               <lb xml:id="p002_tl_r_1_42"/>12. u. dan[ begin[t Paris, Holland, 
+               <lb xml:id="p002_tl_r_1_43"/>Zürich, Triest, Beyrouth, Persien ..[.] 
+               <lb xml:id="p002_tl_r_1_47"/>Bitte, sag nicht mehr dass aus mir 
+               <lb xml:id="p002_tl_r_1_53"/>nichts? wird. Jch bin auf dem 
+               <lb xml:id="p002_tl_r_1_58"/>bessern Weg. Jch bin froh, ach, mehr 
+               <lb xml:id="p002_tl_r_1_65"/>als? das, dass Du hier oben warst. 
+               <lb xml:id="p002_tl_r_1_71"/>Peterchen hat es mir sehr angetan. 
+               <lb xml:id="p002_tl_r_1_76"/>Margot, sie kom[t am 7. endlich – 
+               <lb xml:id="p002_tl_r_1_81"/>l?iebt Euch. Aber vergiss doch</p>
+            <pb xml:id="p003" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0303_003.tif"/>
+            <milestone unit="textregion" xml:id="p003_r_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p003_tl_r_2_1"/>PALACE HOTEL 
+               <lb xml:id="p003_tl_r_2_2"/>HANS BADRUTT 
+               <lb xml:id="p003_tl_r_2_3"/>ST MORITZ 
+               <lb xml:id="p003_tl_r_2_4"/>nicht unser Schüler-Lehrer- 
+               <lb xml:id="p003_tl_r_2_7"/>Verhältnis. Wan[ werde ich Dich 
+               <lb xml:id="p003_tl_r_2_10"/>wohl widersehen? Vielleicht, doch, 
+               <lb xml:id="p003_tl_r_2_13"/>Kom[en Margot u. ich nach Po?rto 
+               <lb xml:id="p003_tl_r_2_14"/>Ronco? Jm Som[er? 
+               <lb xml:id="p003_tl_r_2_17"/>Jch? lauf Co?rviglio? wider ganz 
+               <lb xml:id="p003_tl_r_2_23"/>gut. Aber bis? 2 Uhr mittags 
+               <lb xml:id="p003_tl_r_2_28"/><hi rendition="#u">arbeite ich,</hi> Boni. Und abends 
+               <lb xml:id="p003_tl_r_2_33"/>auch. 
+               <lb xml:id="p003_tl_r_2_34"/>Adieu, grüsse Peter. Wie geht es 
+               <lb xml:id="p003_tl_r_2_39"/>Euren Tieren? Meiner wird jetzt? 
+               <lb xml:id="p003_tl_r_2_43"/>besser ernährt, aber er ist umerzogen. 
+               <lb xml:id="p003_tl_r_2_50"/>Mit viel Liebe:</p>
+            <milestone unit="textregion" xml:id="p003_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p003_l"/>Annemarie?</p>
+            <pb xml:id="p004" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0303_004.tif"/>
+            <milestone unit="textregion" xml:id="p004_r_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p004_l_2"/>Haus Salis –</p>
+            <milestone unit="textregion" xml:id="p004_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p004_l_1"/>Sils-Baselgia</p>
+            <milestone unit="textregion" xml:id="p004_r_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p004_l"/>Tel. Sils 43-50</p>
+            <pb xml:id="p005" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0303_005.tif"/>
+            <milestone unit="textregion" xml:id="p005_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p005_l"/>Herrn Erich Maria Remarque</p>
+            <milestone unit="textregion" xml:id="p005_r_3"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p005_l_3"/>Casa Monte Tabor</p>
+            <milestone unit="textregion" xml:id="p005_r_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p005_l_1"/><hi rendition="#u">Porto Ronco</hi></p>
+            <milestone unit="textregion" xml:id="p005_r_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p005_l_2"/>Tessin</p>
+         </div>
+      </body>
+   </text>
+</TEI>
