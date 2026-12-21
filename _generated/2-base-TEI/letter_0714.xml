@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0714" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0714#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0714</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0714_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0714_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_2_tl_1"/>Holzhausen bei Utting 
+               <lb xml:id="p001_tr_2_tl_2"/>Ammersee 
+               <lb xml:id="p001_tr_2_tl_3"/>Verehrter Herr Professor u. General, 
+               <lb xml:id="p001_tr_2_tl_4"/>es ist ja recht lustig dass ich 
+               <lb xml:id="p001_tr_2_tl_5"/>Ihnen aus Ihrem Bayernland 
+               <lb xml:id="p001_tr_2_tl_6"/>in mein geliebtes Engadin 
+               <lb xml:id="p001_tr_2_tl_7"/>schreiben soll! 
+               <lb xml:id="p001_tr_2_tl_8"/>Aber schönen Dank für die 
+               <lb xml:id="p001_tr_2_tl_9"/>Gratulation, der Doktorhut [wie vorgehen wegen Spatium?] 
+               <lb xml:id="p001_tr_2_tl_10"/>wiegt nicht schwer, u. ich 
+               <lb xml:id="p001_tr_2_tl_11"/>vergesse (u. vermisse) M[sic]anches 
+               <lb xml:id="p001_tr_2_tl_12"/>in anderer Arbeit u. Stille – 
+               <lb xml:id="p001_tr_2_tl_13"/>mit besten Grüssen bitte 
+               <lb xml:id="p001_tr_2_tl_14"/>auch an Ihre verehrte Frau 
+               <lb xml:id="p001_tr_2_tl_15"/><del rend="overstrike">von</del> Ihre ergebene 
+               <lb xml:id="p001_tr_2_tl_16"/>Annemarie Schwarzenbach 
+               <lb xml:id="p001_tr_2_tl_17"/>P.S.[wie ist das wegen Spatien?] Die Dissertation wird hier erst ausgefeilt! –</p>
+         </div>
+      </body>
+   </text>
+</TEI>
