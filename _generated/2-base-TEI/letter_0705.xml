@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0705" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0705#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0705</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0705_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0705_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_2_tl_1"/>30. XI. 30 
+               <lb xml:id="p001_tr_2_tl_2"/>Lieber Herr Haushofer! 
+               <lb xml:id="p001_tr_2_tl_3"/>Vielen herzlichen Dank für Ihren 
+               <lb xml:id="p001_tr_2_tl_4"/>Brief und den Rundschau-Bericht, 
+               <lb xml:id="p001_tr_2_tl_5"/>auf diesen kan[ ich Ihnen noch 
+               <lb xml:id="p001_tr_2_tl_6"/>nicht antworten weil ich noch 
+               <lb xml:id="p001_tr_2_tl_7"/>keine Zeit gefunden habe ihn 
+               <lb xml:id="p001_tr_2_tl_8"/>gründlich zu lesen – 
+               <lb xml:id="p001_tr_2_tl_9"/>Sehr froh bin ich dass auch Sie 
+               <lb xml:id="p001_tr_2_tl_10"/>es gut für mich finden, nach 
+               <lb xml:id="p001_tr_2_tl_11"/>Deutschland zu gehen. Es ist 
+               <lb xml:id="p001_tr_2_tl_12"/>natürlich kein sehr leichter 
+               <lb xml:id="p001_tr_2_tl_13"/>Entschluss, den[ es bedeutet eine 
+               <lb xml:id="p001_tr_2_tl_14"/>Selbst[sic]ändigkeit die auch Verant 
+               <lb xml:id="p001_tr_2_tl_15" break="no"/>wortung ist: ich wähle mir 
+               <lb xml:id="p001_tr_2_tl_16"/>damit einen neuen Kreis, eine 
+               <lb xml:id="p001_tr_2_tl_17"/>neue Arbeit, lauter Dinge die</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0705_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>ausserhalb der "Gegebenheiten" 
+               <lb xml:id="p002_tr_1_tl_2"/>liegen – u. zugleich ist es ein 
+               <lb xml:id="p002_tr_1_tl_3"/>Verzicht auf viele Annehm 
+               <lb xml:id="p002_tr_1_tl_4" break="no"/>lichkeiten die ich hier geniesse. 
+               <lb xml:id="p002_tr_1_tl_5"/>leider ka[n ich Ihnen gar nichts 
+               <lb xml:id="p002_tr_1_tl_6"/>schicken, ich habe wohl 
+               <lb xml:id="p002_tr_1_tl_7"/>geschrieben u. mehr als sonst, 
+               <lb xml:id="p002_tr_1_tl_8"/>aber da liegt nun ein dickes 
+               <lb xml:id="p002_tr_1_tl_9"/>Manuskript eines kleinen Romans 
+               <lb xml:id="p002_tr_1_tl_10"/>vor, von dem ich nicht einmal 
+               <lb xml:id="p002_tr_1_tl_11"/>weiss ob er Sie interessieren 
+               <lb xml:id="p002_tr_1_tl_12"/>würde: Ganz einfache, "menschliche" 
+               <lb xml:id="p002_tr_1_tl_13"/>Nöte sehr junger Menschen, viel 
+               <lb xml:id="p002_tr_1_tl_14"/>Unsicherheit u. Unreife ist sicherlich 
+               <lb xml:id="p002_tr_1_tl_15"/>darin – 
+               <lb xml:id="p002_tr_1_tl_16"/>Und jetzt muss ich auf meine 
+               <lb xml:id="p002_tr_1_tl_17"/>Examen hin arbeiten. Die Disso[sic]rtation 
+               <lb xml:id="p002_tr_1_tl_18"/>ist abgegeben, daher kan[ ich Ihren 
+               <lb xml:id="p002_tr_1_tl_19"/>freundlichen Hinweis auf die Arbeit 
+               <lb xml:id="p002_tr_1_tl_20"/>von Herrn Winz nicht mehr ver 
+               <lb xml:id="p002_tr_1_tl_21" break="no"/>wenden! 
+               <lb xml:id="p002_tr_1_tl_22"/>Mit einem herzlichen Gruss 
+               <lb xml:id="p002_tr_1_tl_23"/>Ihre 
+               <lb xml:id="p002_tr_1_tl_24"/>An[emarie Schwarzenbach</p>
+         </div>
+      </body>
+   </text>
+</TEI>
