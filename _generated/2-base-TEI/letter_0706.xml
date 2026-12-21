@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0706" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0706#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0706</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0706_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0706_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_2_tl_1"/>Bocken, 6. Dez. 30 
+               <lb xml:id="p001_tr_2_tl_2"/>Lieber Herr Haushofer, 
+               <lb xml:id="p001_tr_2_tl_3"/>Vielen herzlichen Dank für Ihren Brief, 
+               <lb xml:id="p001_tr_2_tl_4"/>ich hatte schon von Mama gehört 
+               <lb xml:id="p001_tr_2_tl_5"/>dass Sie Ihre Grossmutter verloren 
+               <lb xml:id="p001_tr_2_tl_6"/>haben und möchte Ihnen mein 
+               <lb xml:id="p001_tr_2_tl_7"/>aufrichtiges Mitgefühl versichern – ich 
+               <lb xml:id="p001_tr_2_tl_8"/>kann sehr gut empfinden dass es 
+               <lb xml:id="p001_tr_2_tl_9"/>ein schwerer Verlust für Sie ist, wen[ 
+               <lb xml:id="p001_tr_2_tl_10"/>ich an meine beiden Grossmütter 
+               <lb xml:id="p001_tr_2_tl_11"/>denke! 
+               <lb xml:id="p001_tr_2_tl_12"/>Sie scheinen sehr viel zu tun zu haben, 
+               <lb xml:id="p001_tr_2_tl_13"/>beinahe ein Trost für den Fleiss 
+               <lb xml:id="p001_tr_2_tl_14"/>den ich aufwenden muss um Disserta 
+               <lb xml:id="p001_tr_2_tl_15" break="no"/>tion u. Repetitionen zu gutem Ende 
+               <lb xml:id="p001_tr_2_tl_16"/>zu bringen! Dabei habe ich noch 
+               <lb xml:id="p001_tr_2_tl_17"/>einmal ein "berufliches" Anliegen 
+               <lb xml:id="p001_tr_2_tl_18"/>an Sie: 
+               <lb xml:id="p001_tr_2_tl_19"/>Mein Professor wünscht dass ich zu 
+               <lb xml:id="p001_tr_2_tl_20"/>dem Teil" Verkehrsgeschichte des 
+               <lb xml:id="p001_tr_2_tl_21"/>Oberengadins" eine kleine, wenige 
+               <lb xml:id="p001_tr_2_tl_22"/>Seiten umfasse[sic] Einleitung über 
+               <lb xml:id="p001_tr_2_tl_23"/>den "geographischen Schauplatz"</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0706_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_4"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_4_tl_1"/>Schreibe, oder besser noch als Ein- 
+               <lb xml:id="p002_tr_4_tl_2"/>leitung zur ganzen Arbeit. 
+               <lb xml:id="p002_tr_4_tl_3"/>Wie fängt man das an: an welchem 
+               <lb xml:id="p002_tr_4_tl_4"/>Hilfsmitteln soll ich das Nötige 
+               <lb xml:id="p002_tr_4_tl_5"/>"ausziehen"? 
+               <lb xml:id="p002_tr_4_tl_6"/>Zweitens soll eine Übersichtskarte 
+               <lb xml:id="p002_tr_4_tl_7"/>mit Einzeichnung alter Strassen, 
+               <lb xml:id="p002_tr_4_tl_8"/>Herbergen, Höfe etc. beigefügt 
+               <lb xml:id="p002_tr_4_tl_9"/>werden. (Ebenfalls nur Oberengadin) 
+               <lb xml:id="p002_tr_4_tl_10"/>Was soll ich als Grundlage nehmen? 
+               <lb xml:id="p002_tr_4_tl_11"/>zu einzelnen Blätter des Siegfried-Atlas, 
+               <lb xml:id="p002_tr_4_tl_12"/>zusammengeklebt, ergeben ein sehr 
+               <lb xml:id="p002_tr_4_tl_13"/>grosses Blatt! 
+               <lb xml:id="p002_tr_4_tl_14"/>Mein kleines Buch ist fertig u. nimmt mir 
+               <lb xml:id="p002_tr_4_tl_15"/>glücklicherweise keine Zeit mehr fort. 
+               <lb xml:id="p002_tr_4_tl_16"/>Sehr gerne will ich Ihnen einen Abzug 
+               <lb xml:id="p002_tr_4_tl_17"/>schicken, weiss aber noch nicht wäre 
+               <lb xml:id="p002_tr_4_tl_18"/>im Solcher vorhanden sein wird! 
+               <lb xml:id="p002_tr_4_tl_19"/>Mit vielen herzlichen Grüssen bitte 
+               <lb xml:id="p002_tr_4_tl_20"/>ich Sie um Entschuldigung für 
+               <lb xml:id="p002_tr_4_tl_21"/>den dauernden Missbrauch Ihrer 
+               <lb xml:id="p002_tr_4_tl_22"/>Kenntnisse! 
+               <lb xml:id="p002_tr_4_tl_23"/>Ihr 
+               <lb xml:id="p002_tr_4_tl_24"/>Annemarie Schwarzenbach.</p>
+            <milestone unit="textregion" xml:id="p002_r"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_l"/>Die <hi rendition="#u">allzu gute</hi> Meinung die Sie von mir 
+               <lb xml:id="p002_l_1"/>hegen, erschüttert mich: Und ich wäre 
+               <lb xml:id="p002_l_2"/>umso ges[?] ein Urteil von 
+               <lb xml:id="p002_l_3"/>Ihnen zu hören –</p>
+         </div>
+      </body>
+   </text>
+</TEI>
