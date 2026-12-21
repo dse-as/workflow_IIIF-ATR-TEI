@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="letter_0701" type="dseas-letter" xml:base="https://annemarie-schwarzenbach.ch/letter_0701#">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0701</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0701_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="p001" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0701_001.jpg"/>
+            <milestone unit="textregion" xml:id="p001_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p001_tr_1_tl_2"/>(26. VI. 1930) 
+               <lb xml:id="p001_tr_1_tl_3"/>BOCKEN 
+               <lb xml:id="p001_tr_1_tl_4"/>OB HORGEN ZÜRICHSEE 
+               <lb xml:id="p001_tr_1_tl_5"/>Lieber Herr Haushofer, ich danke 
+               <lb xml:id="p001_tr_1_tl_6"/>Ihnen sehr für Ihren Brief: 
+               <lb xml:id="p001_tr_1_tl_7"/>ich hab[e inzwischen festgestellt 
+               <lb xml:id="p001_tr_1_tl_8"/>dass ich tatsächlich für den 
+               <lb xml:id="p001_tr_1_tl_9"/>wirtschaftsgeschichtl. Teil der 
+               <lb xml:id="p001_tr_1_tl_10"/>Arbeit auf <hi rendition="#u">Quellen</hi> angewie[sen 
+               <lb xml:id="p001_tr_1_tl_11"/>bin, u. das ist ja insofern[ 
+               <lb xml:id="p001_tr_1_tl_12"/>günstig als ich hier vielleicht 
+               <lb xml:id="p001_tr_1_tl_13"/>ein kleines Stück N[euland 
+               <lb xml:id="p001_tr_1_tl_14"/>bringen kann – 
+               <lb xml:id="p001_tr_1_tl_15"/>In Chur war ich schon, wurde 
+               <lb xml:id="p001_tr_1_tl_16"/>aber nach 3 Tagen krank u. 
+               <lb xml:id="p001_tr_1_tl_17"/>muss daher in den Ferien 
+               <lb xml:id="p001_tr_1_tl_18"/>wie[der hin. 
+               <lb xml:id="p001_tr_1_tl_19"/>Was die Karte anbetrifft, so</p>
+            <pb xml:id="p002" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0701_002.jpg"/>
+            <milestone unit="textregion" xml:id="p002_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p002_tr_1_tl_1"/>handelt es sich <hi rendition="#u">nicht</hi> um 
+               <lb xml:id="p002_tr_1_tl_2"/>eine Orientierung für faule 
+               <lb xml:id="p002_tr_1_tl_3"/>Leute, sondern es sollen 
+               <lb xml:id="p002_tr_1_tl_4"/>Angaben über Bevölkerungs 
+               <lb xml:id="p002_tr_1_tl_5" break="no"/>dichte (eventuell), Südlungsgrenzen, 
+               <lb xml:id="p002_tr_1_tl_6"/>Abau[grenzen hinein kom[en, ferner 
+               <lb xml:id="p002_tr_1_tl_7"/>die Verteilung der <hi rendition="#u">Alpen</hi>, die 
+               <lb xml:id="p002_tr_1_tl_8"/>Meyerhöfe, Herbergen, Hospize 
+               <lb xml:id="p002_tr_1_tl_9"/>u. ähnl. Jch glaube[, ich muss 
+               <lb xml:id="p002_tr_1_tl_10"/>2 Karten machen: die Eine 
+               <lb xml:id="p002_tr_1_tl_11"/>wär[e rein wirtschaftlich, die 
+               <lb xml:id="p002_tr_1_tl_12"/>Ander[e enthielte die Gebietsver 
+               <lb xml:id="p002_tr_1_tl_13" break="no"/>teilung nach Nachbarschaften 
+               <lb xml:id="p002_tr_1_tl_14"/>u. Aepgenossenschaften, nebst 
+               <lb xml:id="p002_tr_1_tl_15"/>Gehöften, Meyereien u.s.f.[ 
+               <lb xml:id="p002_tr_1_tl_16"/>Nun aber zu Ihrer Komposition: 
+               <lb xml:id="p002_tr_1_tl_17"/>ich bin <hi rendition="#u">sehr</hi> unglücklich, 
+               <lb xml:id="p002_tr_1_tl_18"/>Ihnen nicht gedankt zu</p>
+            <pb xml:id="p003" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0701_003.jpg"/>
+            <milestone unit="textregion" xml:id="p003_tr_1"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p003_tr_1_tl_1"/>[1 S. leer]haben, ich war sicher <del rend="overstrike">da</del> es 
+               <lb xml:id="p003_tr_1_tl_2"/>längst getan zu haben! Sie 
+               <lb xml:id="p003_tr_1_tl_3"/>haben mir dam[it eine grosse 
+               <lb xml:id="p003_tr_1_tl_4"/>Freude gemacht, ich finde 
+               <lb xml:id="p003_tr_1_tl_5"/>sowohl das strenge Präludium 
+               <lb xml:id="p003_tr_1_tl_6"/>wie die auf dem wunderbar 
+               <lb xml:id="p003_tr_1_tl_7"/>einfachen Thema aufgebaute 
+               <lb xml:id="p003_tr_1_tl_8"/>Fuge[ wirklich sehr schön, 
+               <lb xml:id="p003_tr_1_tl_9"/>leider spiele ich sie nur 
+               <lb xml:id="p003_tr_1_tl_10"/>mangelhaft! 
+               <lb xml:id="p003_tr_1_tl_11"/>Also nehmen Sie mir bitte 
+               <lb xml:id="p003_tr_1_tl_12"/>meine Nachlässigkeit nicht 
+               <lb xml:id="p003_tr_1_tl_13"/>übel! Mit den besten 
+               <lb xml:id="p003_tr_1_tl_14"/>Grüssen Ihre 
+               <lb xml:id="p003_tr_1_tl_15"/>An[emarie Schwarzenbach</p>
+            <pb xml:id="p004" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0701_004.jpg"/>
+            <milestone unit="textregion" xml:id="p004_tr_2"/>
+            <p xmlns:local="local" local:warning="FML-generated-to-avoid-structural-problems">
+               <lb xml:id="p004_tr_2_tl_1"/>Herrn Dr. A. Haushofer 
+               <lb xml:id="p004_tr_2_tl_2"/>Berlin S.W. 48 
+               <lb xml:id="p004_tr_2_tl_3"/>Wilhelmstr. 23</p>
+            <pb xml:id="p005" facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0701_005.jpg"/>
+            <milestone unit="textregion" xml:id="p005_tr_1"/></div>
+      </body>
+   </text>
+</TEI>
