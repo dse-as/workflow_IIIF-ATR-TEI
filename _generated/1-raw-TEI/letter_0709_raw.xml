@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/tei_dseas.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://cdn.jsdelivr.net/gh/dse-as/oxygen-framework@latest/schema/dseas.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xml:id="letter_0709"
+     type="dseas-letter">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>letter_0709</title>
+         </titleStmt>
+         <publicationStmt>
+            <p/>
+         </publicationStmt>
+         <notesStmt>
+            <note type="global_comment">
+               <p/>
+            </note>
+         </notesStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <repository/>
+                  <collection/>
+                  <idno/>
+               </msIdentifier>
+            </msDesc>
+            <listBibl type="related">
+               <listBibl type="online">
+                  <bibl/>
+               </listBibl>
+            </listBibl>
+         </sourceDesc>
+      </fileDesc>
+      <profileDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName/>
+               <date/>
+               <placeName/>
+            </correspAction>
+            <correspAction type="received">
+               <persName/>
+               <placeName/>
+            </correspAction>
+         </correspDesc>
+         <langUsage>
+            <language/>
+         </langUsage>
+         <textClass>
+            <keywords ana="keywords">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+            <keywords ana="travels">
+               <list>
+                  <item/>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+   </teiHeader>
+   <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="letter_0709_facs.xml">
+      <xi:fallback/>
+      <!--Inclusion path will be adjusted later.-->
+   </xi:include>
+   <text>
+      <body>
+         <div type="letter">
+            <pb xml:id="letter_0709_001"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0709_001.jpg"/>
+            <milestone unit="textregion" xml:id="letter_0709_001_tr_2"/>
+            <lb xml:id="letter_0709_001_tr_2_tl_1"/>(15. VI. 31)[aufnehmen?]
+<lb xml:id="letter_0709_001_tr_2_tl_2"/>14. Juni [Beleistiftzusatz nicht aufnehmen, oder?]
+<lb xml:id="letter_0709_001_tr_2_tl_3"/>Einen schönen Gruss, lieber
+<lb xml:id="letter_0709_001_tr_2_tl_4"/>Herr Haushofer, u. besten
+<lb xml:id="letter_0709_001_tr_2_tl_5"/>Dank für Ihren Brief.
+<lb xml:id="letter_0709_001_tr_2_tl_6"/>So schwarz leuchtets aber aus
+<lb xml:id="letter_0709_001_tr_2_tl_7"/>Deutschland herüber dass
+<lb xml:id="letter_0709_001_tr_2_tl_8"/>man mich wohl gar nicht
+<lb xml:id="letter_0709_001_tr_2_tl_9"/>hin lassen möchte. Trotzdem
+<lb xml:id="letter_0709_001_tr_2_tl_10"/>u. sicher will ich im Herbst
+<lb xml:id="letter_0709_001_tr_2_tl_11"/>kom[en.
+<lb xml:id="letter_0709_001_tr_2_tl_12"/>Meine Reise war prächtig, nur
+<lb xml:id="letter_0709_001_tr_2_tl_13"/>lag ich leider in Paris u.
+<lb xml:id="letter_0709_001_tr_2_tl_14"/>hier nochmals mit Grippe
+<lb xml:id="letter_0709_001_tr_2_tl_15"/>herum.
+<lb xml:id="letter_0709_001_tr_2_tl_16"/>Lassen Sie sichs gut gehen.
+<lb xml:id="letter_0709_001_tr_2_tl_17"/>Ihr[sic]
+<lb xml:id="letter_0709_001_tr_2_tl_19"/>An[emarie Schwarzenbach
+<lb xml:id="letter_0709_001_tr_2_tl_18"/>Und Gruss den E's! [Einschub links]<pb xml:id="letter_0709_002"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0709_002.jpg"/>
+            <milestone unit="textregion" xml:id="letter_0709_002_tr_2"/>
+            <lb xml:id="letter_0709_002_tr_2_tl_1"/>Herrn Dr. A. Haushofer
+<lb xml:id="letter_0709_002_tr_2_tl_2"/><PAGE tag="underlined">Berlin S. W. 48</PAGE>
+<lb xml:id="letter_0709_002_tr_2_tl_3"/>Wilhelmstr. 23<pb xml:id="letter_0709_003"
+                facs="https://iiif.ub.unibe.ch/image/v3/schwarzenbach/letter_0709_003.jpg"/>
+         </div>
+      </body>
+   </text>
+</TEI>
